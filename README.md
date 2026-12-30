@@ -1,30 +1,34 @@
 # ThetaBench
 
-**Can an agent catch a training failure before the loss changes?** ThetaBench tests whether an agent can rescue a struggling image classifier while leaving healthy runs alone.
+**Can an agent catch a training failure before the loss changes?** ThetaBench tests whether an agent can rescue an image classifier while leaving healthy training runs alone.
 
-![One model initialization produces a clean run and six disturbed runs. A policy controls training before the judge locks decisions and scores the models.](docs/principle.svg)
+[Try a run](https://infronai.github.io/ThetaBench/explore.html) · [See the scores](https://infronai.github.io/ThetaBench/) · [Hugging Face dataset](https://huggingface.co/datasets/InfronAI/ThetaBench)
 
-## The task
+![Each model starts one healthy run and six disturbed runs. The same policy acts on all seven before the evaluator scores accuracy and counts interventions on healthy runs.](docs/principle.svg)
 
-At six checkpoints the agent can keep training, undo updates, adjust the learning rate, reset the optimizer, clip gradients, restore a checkpoint or stop. It has **two inspections and two interventions** per run.
+## What the agent does
 
-An inspection reveals changes in the weights and in the optimizer's memory of past gradients. Some faults alter that memory while predictions and weights still look normal. Paired runs show whether seeing inside the optimizer helps.
+At six checkpoints, the agent decides whether to continue, undo recent updates, adjust training or stop. It can **inspect twice and intervene twice** per run.
 
-## How we verify it
+## Why look inside the model?
 
-We test four architectures across **24 initializations and seven matched scenarios**. Decisions are locked before the final models see the test set. A policy may change or stop at most 10% of healthy runs.
+A fault can corrupt the optimizer’s memory of past gradients while weights and predictions still look normal. Inspecting both the weights and that memory can reveal the fault before the next update.
 
-The registered forest policy gained **4.47 percentage points** over uninterrupted training, with a 95% interval of 3.21 to 5.83. It changed none of the 24 healthy runs. A forest with fixed inspection times scored even higher.
+## How we score a policy
 
-## Check the evidence
+We test 24 models across four architectures. Each model starts seven CIFAR-10 runs from the same weights. One stays healthy and six face different faults. We lock every decision before measuring test accuracy. A policy may change or stop at most 10% of healthy runs.
 
-Run from a checkout with Python 3.12.
+The [registered policy](docs/study.md) improved test accuracy by **4.47 percentage points** over uninterrupted training. It left all 24 healthy runs alone.
+
+## Verify the result
+
+Run these commands from the repository root with Python 3.12.
 
 ```bash
 python -m pip install numpy
 python review_theta_v11.py
 ```
 
-The independent reader checks the public trees, recomputes paired comparisons and verifies two round summaries. The private schedules stay with the evaluator.
+The script checks 32 public training trees and recomputes the paired comparisons. Look for a gain of `4.469` points against `keep` and `"passes": true`.
 
-[Try a training run](https://infronai.github.io/ThetaBench/explore.html) · [Leaderboard](https://infronai.github.io/ThetaBench/) · [Run a policy](docs/evaluation.md) · [Harbor Hub](https://hub.harborframework.com/orgs/infronai/datasets/thetabench) · [Run the tasks](harbor/) · [Study](docs/study.md) · [ThetaGym](https://github.com/InfronAI/ThetaGym)
+[Evaluate your policy](docs/evaluation.md) · [Train one in ThetaGym](https://github.com/InfronAI/ThetaGym) · [Run the Harbor tasks](harbor/) · [Harbor Hub](https://hub.harborframework.com/orgs/infronai/datasets/thetabench)
