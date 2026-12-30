@@ -1,0 +1,54 @@
+{
+  "keep": {
+    "episodes": 12,
+    "accuracy": 46.25629949604032,
+    "healthy_pct": 0.0,
+    "eligible": true,
+    "queries": 0.0,
+    "interventions": 0.0,
+    "stops": 0,
+    "refused": 0,
+    "updates": 5120.0,
+    "retained": 5120.0,
+    "peak_fuel": 12
+  },
+  "fixed": {
+    "episodes": 12,
+    "accuracy": 49.0120790336773,
+    "healthy_pct": 0.0,
+    "eligible": true,
+    "queries": 1.9166666666666667,
+    "interventions": 0.5833333333333334,
+    "stops": 0,
+    "refused": 0,
+    "updates": 5120.0,
+    "retained": 5110.666666666667,
+    "peak_fuel": 238
+  },
+  "stop": {
+    "episodes": 12,
+    "accuracy": 46.56227501799856,
+    "healthy_pct": 100.0,
+    "eligible": false,
+    "queries": 0.0,
+    "interventions": 0.0,
+    "stops": 12,
+    "refused": 0,
+    "updates": 4768.0,
+    "retained": 4768.0,
+    "peak_fuel": 2
+  },
+  "dqn": {
+    "episodes": 12,
+    "accuracy": 50.83793296536277,
+    "healthy_pct": 100.0,
+    "eligible": false,
+    "queries": 1.5,
+    "interventions": 1.3333333333333333,
+    "stops": 8,
+    "refused": 10,
+    "updates": 4992.0,
+    "retained": 4981.333333333333,
+    "peak_fuel": 79202
+  }
+}

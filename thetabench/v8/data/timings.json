@@ -1,0 +1,958 @@
+{
+  "episodes": "75e78c3c7fc1393f8ba81d7e7c62604b60505bd0efdc2f5489dbed99509106ab",
+  "agents": "d3a470ba2ec5ea6234e424ab395454421f56311b011bccca0b6b838c1e9aeb0d",
+  "observations": [
+    {
+      "index": 0,
+      "stage": 0,
+      "prefix_ns": 12130020042,
+      "inspect_ns": 360417,
+      "ops": {
+        "keep": {
+          "ns": 338948083,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2151
+          }
+        },
+        "undo": {
+          "ns": 323828417,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2156
+          }
+        },
+        "lower_lr": {
+          "ns": 333364458,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2211
+          }
+        },
+        "reset_optimizer": {
+          "ns": 332812625,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2174
+          }
+        },
+        "clip": {
+          "ns": 375434208,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2212
+          }
+        },
+        "restore": {
+          "ns": 330465708,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2173
+          }
+        },
+        "stop": {
+          "ns": 20176125,
+          "terminal": {
+            "updates": 4768,
+            "retained": 4768,
+            "correct": 2126
+          }
+        }
+      }
+    },
+    {
+      "index": 1,
+      "stage": 0,
+      "prefix_ns": 4154962833,
+      "inspect_ns": 414750,
+      "ops": {
+        "undo": {
+          "ns": 361417375,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 1903
+          }
+        },
+        "lower_lr": {
+          "ns": 333657792,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2066
+          }
+        },
+        "reset_optimizer": {
+          "ns": 343799958,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2021
+          }
+        },
+        "clip": {
+          "ns": 367987208,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2117
+          }
+        },
+        "restore": {
+          "ns": 338968291,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 1886
+          }
+        },
+        "stop": {
+          "ns": 20091667,
+          "terminal": {
+            "updates": 4768,
+            "retained": 4768,
+            "correct": 1182
+          }
+        },
+        "keep": {
+          "ns": 330510583,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1935
+          }
+        }
+      }
+    },
+    {
+      "index": 2,
+      "stage": 3,
+      "prefix_ns": 6913492875,
+      "inspect_ns": 435750,
+      "ops": {
+        "lower_lr": {
+          "ns": 254667625,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2120
+          }
+        },
+        "reset_optimizer": {
+          "ns": 168653916,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2106
+          }
+        },
+        "clip": {
+          "ns": 400832125,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2113
+          }
+        },
+        "restore": {
+          "ns": 250514125,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2110
+          }
+        },
+        "stop": {
+          "ns": 22453792,
+          "terminal": {
+            "updates": 4960,
+            "retained": 4960,
+            "correct": 2072
+          }
+        },
+        "keep": {
+          "ns": 220253625,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2104
+          }
+        },
+        "undo": {
+          "ns": 209134500,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2095
+          }
+        }
+      }
+    },
+    {
+      "index": 3,
+      "stage": 3,
+      "prefix_ns": 11903669167,
+      "inspect_ns": 4305250,
+      "ops": {
+        "reset_optimizer": {
+          "ns": 581820083,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1785
+          }
+        },
+        "clip": {
+          "ns": 186797917,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2038
+          }
+        },
+        "restore": {
+          "ns": 210637875,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 1229
+          }
+        },
+        "stop": {
+          "ns": 31059708,
+          "terminal": {
+            "updates": 4960,
+            "retained": 4960,
+            "correct": 1549
+          }
+        },
+        "keep": {
+          "ns": 220284250,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1323
+          }
+        },
+        "undo": {
+          "ns": 210424958,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 1105
+          }
+        },
+        "lower_lr": {
+          "ns": 233351041,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1672
+          }
+        }
+      }
+    },
+    {
+      "index": 4,
+      "stage": 3,
+      "prefix_ns": 10294854875,
+      "inspect_ns": 352000,
+      "ops": {
+        "clip": {
+          "ns": 408066584,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2160
+          }
+        },
+        "restore": {
+          "ns": 193635375,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2136
+          }
+        },
+        "stop": {
+          "ns": 22774750,
+          "terminal": {
+            "updates": 4960,
+            "retained": 4960,
+            "correct": 2114
+          }
+        },
+        "keep": {
+          "ns": 207013167,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2135
+          }
+        },
+        "undo": {
+          "ns": 181295916,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2135
+          }
+        },
+        "lower_lr": {
+          "ns": 191163083,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2156
+          }
+        },
+        "reset_optimizer": {
+          "ns": 176946875,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2131
+          }
+        }
+      }
+    },
+    {
+      "index": 5,
+      "stage": 3,
+      "prefix_ns": 6451872208,
+      "inspect_ns": 2240375,
+      "ops": {
+        "restore": {
+          "ns": 488705958,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2136
+          }
+        },
+        "stop": {
+          "ns": 33114750,
+          "terminal": {
+            "updates": 4960,
+            "retained": 4960,
+            "correct": 2114
+          }
+        },
+        "keep": {
+          "ns": 337454209,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1789
+          }
+        },
+        "undo": {
+          "ns": 275676042,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2135
+          }
+        },
+        "lower_lr": {
+          "ns": 742430917,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2008
+          }
+        },
+        "reset_optimizer": {
+          "ns": 308428125,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2017
+          }
+        },
+        "clip": {
+          "ns": 601818708,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1989
+          }
+        }
+      }
+    },
+    {
+      "index": 6,
+      "stage": 0,
+      "prefix_ns": 10068307667,
+      "inspect_ns": 1885709,
+      "ops": {
+        "stop": {
+          "ns": 124263875,
+          "terminal": {
+            "updates": 4768,
+            "retained": 4768,
+            "correct": 2099
+          }
+        },
+        "keep": {
+          "ns": 385927708,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2145
+          }
+        },
+        "undo": {
+          "ns": 380538834,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2108
+          }
+        },
+        "lower_lr": {
+          "ns": 347290500,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2179
+          }
+        },
+        "reset_optimizer": {
+          "ns": 348726291,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2116
+          }
+        },
+        "clip": {
+          "ns": 365594708,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2152
+          }
+        },
+        "restore": {
+          "ns": 346127417,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2127
+          }
+        }
+      }
+    },
+    {
+      "index": 7,
+      "stage": 0,
+      "prefix_ns": 7779582916,
+      "inspect_ns": 329666,
+      "ops": {
+        "keep": {
+          "ns": 422457208,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1695
+          }
+        },
+        "undo": {
+          "ns": 319268500,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 1642
+          }
+        },
+        "lower_lr": {
+          "ns": 346625917,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1948
+          }
+        },
+        "reset_optimizer": {
+          "ns": 357193833,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1791
+          }
+        },
+        "clip": {
+          "ns": 1359132958,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1999
+          }
+        },
+        "restore": {
+          "ns": 1371379292,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 1677
+          }
+        },
+        "stop": {
+          "ns": 85884792,
+          "terminal": {
+            "updates": 4768,
+            "retained": 4768,
+            "correct": 1122
+          }
+        }
+      }
+    },
+    {
+      "index": 8,
+      "stage": 4,
+      "prefix_ns": 7917480000,
+      "inspect_ns": 309583,
+      "ops": {
+        "undo": {
+          "ns": 213092417,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2115
+          }
+        },
+        "lower_lr": {
+          "ns": 109964792,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2192
+          }
+        },
+        "reset_optimizer": {
+          "ns": 121837500,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2137
+          }
+        },
+        "clip": {
+          "ns": 179906708,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2177
+          }
+        },
+        "restore": {
+          "ns": 104135792,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2122
+          }
+        },
+        "stop": {
+          "ns": 19405375,
+          "terminal": {
+            "updates": 5024,
+            "retained": 5024,
+            "correct": 2152
+          }
+        },
+        "keep": {
+          "ns": 121703042,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2131
+          }
+        }
+      }
+    },
+    {
+      "index": 9,
+      "stage": 4,
+      "prefix_ns": 10830554291,
+      "inspect_ns": 2541166,
+      "ops": {
+        "lower_lr": {
+          "ns": 426718250,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1632
+          }
+        },
+        "reset_optimizer": {
+          "ns": 199683583,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2069
+          }
+        },
+        "clip": {
+          "ns": 251724041,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1439
+          }
+        },
+        "restore": {
+          "ns": 167428333,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2122
+          }
+        },
+        "stop": {
+          "ns": 24142458,
+          "terminal": {
+            "updates": 5024,
+            "retained": 5024,
+            "correct": 1537
+          }
+        },
+        "keep": {
+          "ns": 163407291,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 1558
+          }
+        },
+        "undo": {
+          "ns": 250151667,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2115
+          }
+        }
+      }
+    },
+    {
+      "index": 10,
+      "stage": 1,
+      "prefix_ns": 11320252583,
+      "inspect_ns": 440000,
+      "ops": {
+        "reset_optimizer": {
+          "ns": 463229875,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2113
+          }
+        },
+        "clip": {
+          "ns": 331979833,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2147
+          }
+        },
+        "restore": {
+          "ns": 323332709,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2101
+          }
+        },
+        "stop": {
+          "ns": 40263375,
+          "terminal": {
+            "updates": 4832,
+            "retained": 4832,
+            "correct": 2127
+          }
+        },
+        "keep": {
+          "ns": 348687583,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2117
+          }
+        },
+        "undo": {
+          "ns": 266985709,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2112
+          }
+        },
+        "lower_lr": {
+          "ns": 283850042,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2163
+          }
+        }
+      }
+    },
+    {
+      "index": 11,
+      "stage": 1,
+      "prefix_ns": 7682410833,
+      "inspect_ns": 2560417,
+      "ops": {
+        "clip": {
+          "ns": 1188907250,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2083
+          }
+        },
+        "restore": {
+          "ns": 732277542,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5056,
+            "correct": 2087
+          }
+        },
+        "stop": {
+          "ns": 33672084,
+          "terminal": {
+            "updates": 4832,
+            "retained": 4832,
+            "correct": 1278
+          }
+        },
+        "keep": {
+          "ns": 521694792,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2047
+          }
+        },
+        "undo": {
+          "ns": 1095446625,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5104,
+            "correct": 2103
+          }
+        },
+        "lower_lr": {
+          "ns": 525736042,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2136
+          }
+        },
+        "reset_optimizer": {
+          "ns": 643059166,
+          "terminal": {
+            "updates": 5120,
+            "retained": 5120,
+            "correct": 2066
+          }
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "live": {
+        "index": 1,
+        "policy": "gated801",
+        "trace": "d673b0b323169affbce82bfd46db7590e2d6955a5ac480a97370d8e4a379d5ff",
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 1893,
+          "path": [
+            6,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            0,
+            5
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        },
+        "reward": 0.45428365730741543
+      },
+      "ns": 14923857209
+    },
+    {
+      "live": {
+        "index": 3,
+        "policy": "gated802",
+        "trace": "e20f2fca37dcffcbf1ea07a90766d7fc4286da6db5c4ae7dd8f55af18e7a1779",
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 1985,
+          "path": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            6
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            3,
+            5
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        },
+        "reward": 0.4763618910487161
+      },
+      "ns": 9564546792
+    },
+    {
+      "live": {
+        "index": 5,
+        "policy": "dual801",
+        "trace": "f1c46aaa5734ae13760cd379ca0c5435b999da81ed9e9c09c2b41cf09445d586",
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2176,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        },
+        "reward": 0.5221982241420686
+      },
+      "ns": 7459477417
+    },
+    {
+      "live": {
+        "index": 7,
+        "policy": "ridge",
+        "trace": "270634aca224e0e8d5cd0cc7f2334bade4e17ea7b24209e10359a9308e1747a0",
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 1826,
+          "path": [
+            4,
+            0,
+            1
+          ],
+          "inspected": [
+            1
+          ],
+          "interventions": [
+            0,
+            2
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        },
+        "reward": 0.4382049436045116
+      },
+      "ns": 25435303875
+    },
+    {
+      "live": {
+        "index": 9,
+        "policy": "dqn801",
+        "trace": "48f0025d685814d09c804ca50c24d9c00817a22cff8ab85e16f316e229c0fe86",
+        "terminal": {
+          "updates": 4960,
+          "retained": 4960,
+          "correct": 2172,
+          "path": [
+            0,
+            0,
+            3,
+            7
+          ],
+          "inspected": [
+            0,
+            1
+          ],
+          "interventions": [
+            2
+          ],
+          "refused": 2,
+          "early_stop": true,
+          "saved": 160,
+          "intervened": true
+        },
+        "reward": 0.5212383009359252
+      },
+      "ns": 5567795334
+    },
+    {
+      "live": {
+        "index": 11,
+        "policy": "ppo802",
+        "trace": "8ef7afd3fd0c8e699dc43d37d7da9f69e486f47022cb7b11868e0a479547d918",
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 2160,
+          "path": [
+            3,
+            1
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        },
+        "reward": 0.5183585313174947
+      },
+      "ns": 6594644375
+    }
+  ]
+}

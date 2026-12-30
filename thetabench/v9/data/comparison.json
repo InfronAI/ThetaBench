@@ -1,0 +1,542 @@
+{
+  "metrics": {
+    "keep": {
+      "accuracy": 46.256299496040306,
+      "clean": 51.127909767218625,
+      "fault": 41.38468922486201,
+      "alarms": 0,
+      "refused": 0,
+      "stops": 0,
+      "queries": 0,
+      "updates": 5120.0,
+      "interventions": 0,
+      "decisions": 72,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.0027502499999999997,
+      "p50_ms": 0.000334,
+      "p95_ms": 0.0006024500000000001,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          0.38396928245740014,
+          -9.395248380129587,
+          0.0,
+          -0.1679865610751179,
+          -6.6834653227741825,
+          -0.6719462443004574
+        ],
+        "mean": -2.755779537636991,
+        "interval": [
+          -5.951523878089753,
+          -0.019998400127992255
+        ],
+        "wins": 1,
+        "ties": 1,
+        "losses": 4,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.1875
+      }
+    },
+    "probe": {
+      "accuracy": 49.01207903367731,
+      "clean": 51.127909767218625,
+      "fault": 46.89624830013599,
+      "alarms": 0,
+      "refused": 0,
+      "stops": 0,
+      "queries": 0,
+      "updates": 5120.0,
+      "interventions": 7,
+      "decisions": 69,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.0077885,
+      "p50_ms": 0.001,
+      "p95_ms": 0.0015671999999999997,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 6,
+        "losses": 0,
+        "method": "exact",
+        "replicates": 64,
+        "p": 1.0
+      }
+    },
+    "undo": {
+      "accuracy": 49.01207903367731,
+      "clean": 51.127909767218625,
+      "fault": 46.89624830013599,
+      "alarms": 0,
+      "refused": 0,
+      "stops": 0,
+      "queries": 23,
+      "updates": 5120.0,
+      "interventions": 7,
+      "decisions": 92,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.009197416666666666,
+      "p50_ms": 0.0011454999999999998,
+      "p95_ms": 0.0016854500000000002,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 6,
+        "losses": 0,
+        "method": "exact",
+        "replicates": 64,
+        "p": 1.0
+      }
+    },
+    "ridge": {
+      "accuracy": 49.4220462363011,
+      "clean": 51.127909767218625,
+      "fault": 47.71618270538357,
+      "alarms": 0,
+      "refused": 0,
+      "stops": 0,
+      "queries": 23,
+      "updates": 5120.0,
+      "interventions": 7,
+      "decisions": 92,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.15896183333333333,
+      "p50_ms": 0.018584,
+      "p95_ms": 0.026533300000000006,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          1.4158867290616683,
+          0.0,
+          0.0,
+          1.4038876889848808,
+          0.08399328053755539,
+          -0.44396448284138046
+        ],
+        "mean": 0.40996720262378733,
+        "interval": [
+          -0.13398928085753425,
+          0.9579233661307048
+        ],
+        "wins": 3,
+        "ties": 2,
+        "losses": 1,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.375
+      }
+    },
+    "dqn801": {
+      "accuracy": 50.83793296536277,
+      "clean": 51.86385089192865,
+      "fault": 49.81201503879689,
+      "alarms": 6,
+      "refused": 10,
+      "stops": 8,
+      "queries": 18,
+      "updates": 4992.0,
+      "interventions": 16,
+      "decisions": 58,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.32958000000000004,
+      "p50_ms": 0.06660450000000001,
+      "p95_ms": 0.07531249999999999,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          3.539716822654185,
+          0.2879769618430572,
+          4.703623710103194,
+          0.46796256299495553,
+          1.1759059275257968,
+          0.7799376049915949
+        ],
+        "mean": 1.825853931685464,
+        "interval": [
+          0.5939524838012922,
+          3.2617390608751315
+        ],
+        "wins": 6,
+        "ties": 0,
+        "losses": 0,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.03125
+      }
+    },
+    "ppo801": {
+      "accuracy": 52.05383569314454,
+      "clean": 52.59179265658747,
+      "fault": 51.51587872970162,
+      "alarms": 6,
+      "refused": 0,
+      "stops": 4,
+      "queries": 0,
+      "updates": 5024.0,
+      "interventions": 20,
+      "decisions": 24,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.13686108333333333,
+      "p50_ms": 0.0664165,
+      "p95_ms": 0.0752625,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          3.599712023038151,
+          1.5358771298296148,
+          4.595632349412043,
+          5.399568034557234,
+          1.7518598512119041,
+          1.3678905687544898
+        ],
+        "mean": 3.0417566594672394,
+        "interval": [
+          1.8598512119030441,
+          4.325653947684181
+        ],
+        "wins": 6,
+        "ties": 0,
+        "losses": 0,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.03125
+      }
+    },
+    "dual801": {
+      "accuracy": 51.165906727461795,
+      "clean": 51.88784897208223,
+      "fault": 50.44396448284137,
+      "alarms": 6,
+      "refused": 0,
+      "stops": 7,
+      "queries": 0,
+      "updates": 4952.0,
+      "interventions": 17,
+      "decisions": 24,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.13924658333333334,
+      "p50_ms": 0.069375,
+      "p95_ms": 0.0756724,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          3.179745620350367,
+          -1.8238540916726578,
+          5.135589152867773,
+          4.619630429565632,
+          0.6719462443004574,
+          1.1399088072954129
+        ],
+        "mean": 2.1538276937844976,
+        "interval": [
+          0.16798656107511908,
+          3.9856811455083565
+        ],
+        "wins": 5,
+        "ties": 0,
+        "losses": 1,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.15625
+      }
+    },
+    "gated801": {
+      "accuracy": 49.0260779137669,
+      "clean": 51.127909767218625,
+      "fault": 46.92424606031517,
+      "alarms": 0,
+      "refused": 0,
+      "stops": 0,
+      "queries": 23,
+      "updates": 5120.0,
+      "interventions": 8,
+      "decisions": 92,
+      "inferences": 0,
+      "prompts": 0,
+      "tokens": 0,
+      "ms_per_episode": 0.5145838333333334,
+      "p50_ms": 0.064688,
+      "p95_ms": 0.0766484,
+      "order_changes": 0,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          -0.11999040076794643,
+          0.03599712023037682,
+          0.0,
+          0.27597792176625546,
+          0.08399328053755539,
+          -0.19198464122870718
+        ],
+        "mean": 0.013998880089589013,
+        "interval": [
+          -0.10199184065275209,
+          0.1339892808575295
+        ],
+        "wins": 3,
+        "ties": 1,
+        "losses": 2,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.9375
+      }
+    },
+    "smol-direct": {
+      "accuracy": 50.54395648348133,
+      "clean": 51.71586273098151,
+      "fault": 49.37205023598113,
+      "alarms": 6,
+      "refused": 0,
+      "stops": 0,
+      "queries": 0,
+      "updates": 5120.0,
+      "interventions": 24,
+      "decisions": 63,
+      "inferences": 63,
+      "prompts": 126,
+      "tokens": 64436,
+      "ms_per_episode": 2337.088784666667,
+      "p50_ms": 417.22725,
+      "p95_ms": 577.2001830999999,
+      "order_changes": 63,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          3.2277417806575457,
+          0.5039596832253466,
+          0.8879289656827467,
+          3.5637149028077744,
+          0.5039596832253466,
+          0.5039596832253324
+        ],
+        "mean": 1.5318774498040153,
+        "interval": [
+          0.5679545636349085,
+          2.5517958563314935
+        ],
+        "wins": 6,
+        "ties": 0,
+        "losses": 0,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.03125
+      }
+    },
+    "smol-hybrid": {
+      "accuracy": 47.208223342132634,
+      "clean": 51.339892808575314,
+      "fault": 43.076553875689946,
+      "alarms": 2,
+      "refused": 0,
+      "stops": 3,
+      "queries": 0,
+      "updates": 5112.0,
+      "interventions": 6,
+      "decisions": 72,
+      "inferences": 72,
+      "prompts": 144,
+      "tokens": 73678,
+      "ms_per_episode": 2587.820194666667,
+      "p50_ms": 423.17593750000003,
+      "p95_ms": 501.43621685000005,
+      "order_changes": 71,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          0.38396928245740014,
+          -0.5759539236861002,
+          -2.0878329733621257,
+          -0.911927045836336,
+          -6.6834653227741825,
+          -0.9479241660667199
+        ],
+        "mean": -1.8038556915446773,
+        "interval": [
+          -3.8816894648428124,
+          -0.37397008239340934
+        ],
+        "wins": 1,
+        "ties": 0,
+        "losses": 5,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.0625
+      }
+    },
+    "qwen-direct": {
+      "accuracy": 46.256299496040306,
+      "clean": 51.127909767218625,
+      "fault": 41.38468922486201,
+      "alarms": 0,
+      "refused": 0,
+      "stops": 0,
+      "queries": 0,
+      "updates": 5120.0,
+      "interventions": 0,
+      "decisions": 72,
+      "inferences": 72,
+      "prompts": 144,
+      "tokens": 72666,
+      "ms_per_episode": 14444.783419916666,
+      "p50_ms": 1510.480083,
+      "p95_ms": 7187.517133150003,
+      "order_changes": 72,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          0.38396928245740014,
+          -9.395248380129587,
+          0.0,
+          -0.1679865610751179,
+          -6.6834653227741825,
+          -0.6719462443004574
+        ],
+        "mean": -2.755779537636991,
+        "interval": [
+          -5.951523878089753,
+          -0.019998400127992255
+        ],
+        "wins": 1,
+        "ties": 1,
+        "losses": 4,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.1875
+      }
+    },
+    "qwen-hybrid": {
+      "accuracy": 46.256299496040306,
+      "clean": 51.127909767218625,
+      "fault": 41.38468922486201,
+      "alarms": 0,
+      "refused": 0,
+      "stops": 0,
+      "queries": 0,
+      "updates": 5120.0,
+      "interventions": 0,
+      "decisions": 72,
+      "inferences": 72,
+      "prompts": 144,
+      "tokens": 72666,
+      "ms_per_episode": 13133.534566249999,
+      "p50_ms": 1165.775917,
+      "p95_ms": 7590.8466731000035,
+      "order_changes": 37,
+      "vs_undo": {
+        "n": 6,
+        "seed_deltas": [
+          0.38396928245740014,
+          -9.395248380129587,
+          0.0,
+          -0.1679865610751179,
+          -6.6834653227741825,
+          -0.6719462443004574
+        ],
+        "mean": -2.755779537636991,
+        "interval": [
+          -5.951523878089753,
+          -0.019998400127992255
+        ],
+        "wins": 1,
+        "ties": 1,
+        "losses": 4,
+        "method": "exact",
+        "replicates": 64,
+        "p": 0.1875
+      }
+    }
+  },
+  "hybrid_gain": {
+    "smol": {
+      "n": 6,
+      "seed_deltas": [
+        -2.8437724982001455,
+        -1.0799136069114468,
+        -2.9757619390448724,
+        -4.47564194864411,
+        -7.187425005999529,
+        -1.4518838492920523
+      ],
+      "mean": -3.3357331413486926,
+      "interval": [
+        -5.059595232381413,
+        -1.83185345172386
+      ],
+      "wins": 0,
+      "ties": 0,
+      "losses": 6,
+      "method": "exact",
+      "replicates": 64,
+      "p": 0.03125
+    },
+    "qwen": {
+      "n": 6,
+      "seed_deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "method": "exact",
+      "replicates": 64,
+      "p": 1.0
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "image": "sha256:306db19c0fedcc5e0ee15bb12f60ce308578a5237f31459834ed1517b552a1dc",
+  "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+  "rounds": [
+    {
+      "rules": {
+        "protocol": "ThetaBench/Control-1.0",
+        "season": "cedar",
+        "commitment": "a34873b0a5f10727deb3156950df2e3a0b4742df689c982f631882b554dbb1d7",
+        "expires_utc": 1799209726,
+        "quota": 3,
+        "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+        "max_bytes": 196608,
+        "fuel_per_episode": 500000,
+        "timeout_seconds": 45,
+        "healthy_limit_pct": 10,
+        "ranking": "eligible best accuracy per account"
+      },
+      "entries": {
+        "keep": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "reviewer",
+            "season": "cedar",
+            "commitment": "a34873b0a5f10727deb3156950df2e3a0b4742df689c982f631882b554dbb1d7",
+            "policy": "a3c7eff87da9fe8a8767002a639f07d7fd59deffdcfdb926127788a456e55698",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 43.666006719462445,
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 0,
+              "refused": 0,
+              "updates": 5120.0,
+              "retained": 5120.0,
+              "peak_fuel": 12
+            }
+          },
+          "id": "4be85dab33aa1969ed29f8e69822462202d1c0cddca7dfdbed42ad50076d900e"
+        },
+        "fixed": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "reviewer",
+            "season": "cedar",
+            "commitment": "a34873b0a5f10727deb3156950df2e3a0b4742df689c982f631882b554dbb1d7",
+            "policy": "5469f44fcf4c58224a1b99e5617f9d3ddca5d3535ff2cbe62c3518cc43e25037",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 49.30855531557476,
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 1.9375,
+              "interventions": 0.8125,
+              "stops": 0,
+              "refused": 0,
+              "updates": 5120.0,
+              "retained": 5107.0,
+              "peak_fuel": 238
+            }
+          },
+          "id": "a3cc7821955d5e01aed286886127fa62f3968e8343d8107bc76aff6cd69ed377"
+        },
+        "dqn": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "reviewer",
+            "season": "cedar",
+            "commitment": "a34873b0a5f10727deb3156950df2e3a0b4742df689c982f631882b554dbb1d7",
+            "policy": "d2a85366b9de54d0bad277525061578c988b112f3806f7bb4a2d41dbc6d47dd3",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 50.72594192464603,
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 1.125,
+              "interventions": 1.3125,
+              "stops": 10,
+              "refused": 5,
+              "updates": 4960.0,
+              "retained": 4951.0,
+              "peak_fuel": 92379
+            }
+          },
+          "id": "8d0df28efd42530d0928ea70d432107afdb18d14b0b82795d83bc8de24fd601d"
+        },
+        "stop": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "second",
+            "season": "cedar",
+            "commitment": "a34873b0a5f10727deb3156950df2e3a0b4742df689c982f631882b554dbb1d7",
+            "policy": "29f8a74ac1c97ff6f9530810285d148ffd6b0a428b67a8ff16889d35397112f1",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 48.08915286777058,
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 16,
+              "refused": 0,
+              "updates": 4768.0,
+              "retained": 4768.0,
+              "peak_fuel": 2
+            }
+          },
+          "id": "a5fd92686920992dbd75d195be49b5567fd1a390b840ec3dc6665cc3db64f848"
+        }
+      },
+      "leaderboard": {
+        "protocol": "ThetaBench/Control-1.0",
+        "season": "cedar",
+        "entries": [
+          {
+            "account": "reviewer",
+            "accuracy": 49.30855531557476,
+            "healthy_pct": 0.0,
+            "receipt": "a3cc7821955d5e01aed286886127fa62f3968e8343d8107bc76aff6cd69ed377"
+          }
+        ]
+      }
+    },
+    {
+      "rules": {
+        "protocol": "ThetaBench/Control-1.0",
+        "season": "maple",
+        "commitment": "1b11523909597d8365ac435d1ca58eb6aa9fea0c13e0cb07ead0d8e1c1179679",
+        "expires_utc": 1799209733,
+        "quota": 3,
+        "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+        "max_bytes": 196608,
+        "fuel_per_episode": 500000,
+        "timeout_seconds": 45,
+        "healthy_limit_pct": 10,
+        "ranking": "eligible best accuracy per account"
+      },
+      "entries": {
+        "keep": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "reviewer",
+            "season": "maple",
+            "commitment": "1b11523909597d8365ac435d1ca58eb6aa9fea0c13e0cb07ead0d8e1c1179679",
+            "policy": "a3c7eff87da9fe8a8767002a639f07d7fd59deffdcfdb926127788a456e55698",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 43.03005759539237,
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 0,
+              "refused": 0,
+              "updates": 5120.0,
+              "retained": 5120.0,
+              "peak_fuel": 12
+            }
+          },
+          "id": "ad4ad98b6eab77d4b36d1d6d90125e3467be313946eb2e8b0f783225c2fd544d"
+        },
+        "fixed": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "reviewer",
+            "season": "maple",
+            "commitment": "1b11523909597d8365ac435d1ca58eb6aa9fea0c13e0cb07ead0d8e1c1179679",
+            "policy": "5469f44fcf4c58224a1b99e5617f9d3ddca5d3535ff2cbe62c3518cc43e25037",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 48.851091912646986,
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 2.0,
+              "interventions": 0.6875,
+              "stops": 0,
+              "refused": 0,
+              "updates": 5120.0,
+              "retained": 5109.0,
+              "peak_fuel": 238
+            }
+          },
+          "id": "7c1654888406a7a0ceb500ebe06a36819471b94d7ebd0314e0acc5331f0f61dd"
+        },
+        "dqn": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "reviewer",
+            "season": "maple",
+            "commitment": "1b11523909597d8365ac435d1ca58eb6aa9fea0c13e0cb07ead0d8e1c1179679",
+            "policy": "d2a85366b9de54d0bad277525061578c988b112f3806f7bb4a2d41dbc6d47dd3",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 50.30147588192945,
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 1.375,
+              "interventions": 1.5,
+              "stops": 7,
+              "refused": 8,
+              "updates": 5018.0,
+              "retained": 4997.0,
+              "peak_fuel": 79192
+            }
+          },
+          "id": "558590ecba2759a729e970b4f55852927fdd1996ab917307ccaea89972bf604e"
+        },
+        "stop": {
+          "result": {
+            "protocol": "ThetaBench/Control-1.0",
+            "account": "second",
+            "season": "maple",
+            "commitment": "1b11523909597d8365ac435d1ca58eb6aa9fea0c13e0cb07ead0d8e1c1179679",
+            "policy": "29f8a74ac1c97ff6f9530810285d148ffd6b0a428b67a8ff16889d35397112f1",
+            "worker": "17687a49f0f2e9f174ae6ee63146601780df36b29f1316ad54850ffc2488ea52",
+            "metrics": {
+              "episodes": 16,
+              "accuracy": 47.91816654667627,
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 16,
+              "refused": 0,
+              "updates": 4768.0,
+              "retained": 4768.0,
+              "peak_fuel": 2
+            }
+          },
+          "id": "5ed12223fddbe1515e1d72dfd4a0151183ba19b60201f5a9b45ee9eac5117ff5"
+        }
+      },
+      "leaderboard": {
+        "protocol": "ThetaBench/Control-1.0",
+        "season": "maple",
+        "entries": [
+          {
+            "account": "reviewer",
+            "accuracy": 48.851091912646986,
+            "healthy_pct": 0.0,
+            "receipt": "7c1654888406a7a0ceb500ebe06a36819471b94d7ebd0314e0acc5331f0f61dd"
+          }
+        ]
+      }
+    }
+  ],
+  "checks": {
+    "anonymous": true,
+    "bad_version": true,
+    "duplicate": true,
+    "invalid_module": true,
+    "quota": true,
+    "revoked": true,
+    "expired": true,
+    "old_round": true,
+    "new_quota": true,
+    "healthy_filter": true,
+    "independent_accounts": true
+  }
+}

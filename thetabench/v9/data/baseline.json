@@ -1,0 +1,4977 @@
+{
+  "cfg": "212b244cf8e73ef9fad201c96011432b4756b1b2babb7a542a850733ba340acc",
+  "id": "f1384328c0d43a3b47684f4bf06999e0f144ad2e8a586f2999a13adfad3af131",
+  "data": {
+    "keep": [
+      {
+        "steps": [
+          {
+            "ns": 5083,
+            "action": 0,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "242a03a7672aa1e0600c04b17c7d018d2ef1f573d88d331d364190b55fd64de9"
+          },
+          {
+            "ns": 625,
+            "action": 0,
+            "input": "75d2cf0c2757fb4cdc8fbc0f5482534bee2371956363cf2c6b5a5278b4592ae0"
+          },
+          {
+            "ns": 541,
+            "action": 0,
+            "input": "dd8759b440e3a7b2da5ab79733dd4f819826ec59be0e2b3658a51dee5831e101"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "03c648cb25499c424be8ed0f2b2e1952efb31f63c59f7f63d67ed40ae4f92239"
+          },
+          {
+            "ns": 417,
+            "action": 0,
+            "input": "2a549889c45e642d1c0cc6abb1db15cc270159fb2729d58d81383c6b5258599e"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2151,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 708,
+            "action": 0,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 500,
+            "action": 0,
+            "input": "d77a404fb6437ed75041f4e0d6d38579f9c9ec63f961eaccde353586cc2fe96f"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "cc97eba2f9fc9530c2919a874ea79ebabcf85b94842877385c42c653a293c82b"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "1e79e629ec0ab622b5ffd39a79c2a842636612a5260b874349759392c6c887c3"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "76beba40b3603e4b3670d6ade3c0976e9289a15ef8a3c0bbde1429ec3a0feb86"
+          },
+          {
+            "ns": 416,
+            "action": 0,
+            "input": "73099a4527f7b1d67ac4e221d6ba05eadc956c366b4dc5fb32072a7a42fb3e58"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1935,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 583,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "bae8e5706403ea20a5694d469205407d0b71235a263ac0fbc36a3329670c44f1"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "b656ebb124cbdcd5697954df443e4ef28e0eddf2df763d385f94f60d9b5c2574"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "d7e1a944ce023163ced07d13993942077616441f6934faf51ca49f35661a3a7a"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "3a302e72b7ee027b84e3bb17d4e8a6692a916265178abbcad65f797d63e39ca9"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2104,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 584,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "bae8e5706403ea20a5694d469205407d0b71235a263ac0fbc36a3329670c44f1"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "42f003ee3fedd6ff7819d42a7e3b82f43b8e1c69009c17c76ceef6fc2de724a0"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "59db007f91563ed64b39033f0abc954d84f3c1b86823b0530f0fc0356de29041"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "d8a713904e97571e49009ed0e2a91e189803b6e18082d10a723b6d0c7c42a1f8"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1323,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 541,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "0f0529de25c9b81ee33b3b53c3388031db1315630c335e4d0ef2c0f0ab4a8648"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "2bbd45d2b90fba9c67e8bd2c856764d8a744694ac3ebcc28e95635730ae4fd40"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "0b6b28fa860de528342c70fc87ea6ccdd7f7ad397f04fdc7ee4ac87da19c8eae"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "1a687a6a427b759f2ce21bc20bc3b93b4a6cb51c66005303a7082d3ea480dbd6"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2135,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 541,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "0f0529de25c9b81ee33b3b53c3388031db1315630c335e4d0ef2c0f0ab4a8648"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "2bbd45d2b90fba9c67e8bd2c856764d8a744694ac3ebcc28e95635730ae4fd40"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "d4106d921b936328fc820ec36458b7e0a478f8fb16db77a40d15f969dafbb8bc"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "bde99f3020c982b77a83cf7c0bd7f37d94d1340c09fbdd6f01be408e2eaf1354"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1789,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 542,
+            "action": 0,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "c4da95d1fdcceaea6fe3fb7f68c6cbea27e4fb19be2666ef513a97486a82c99b"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "50726e886a592bef1a9f7e0b96a40fa408f05515864602c2367922b286d962c3"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "0cc152e2105fcc2685cb5e833d390f510cd4bdbd92549c7511c0be9a53afc552"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "dbda4a5aec1397b55875bc7519262690d5627e326412cf3e4f536796bcbe784c"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "b4042456ef396fc5eeb8d4e3690ae6109b24424da4f4a7d0c9fdef247a07a23d"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2145,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 541,
+            "action": 0,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "d3231d5845dc57be1b5908a521835251a3a3803d19c63f66b67d15024c026cb8"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "36b6578abf16d4bdcc5de2b3079adaee1656cd21a2056bc162c5bafad75fe3bb"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "677863f85305b1810aee477029d7857ba0c4036236c5ccebeed489c602ce8157"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "aefead52fb3a3e8952124303359708702aaf63009e1507e85e1ac1b801ea64d1"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "cf465ba1d47835b7a42b860f3c7aa68b27b356305415b1edb294d46091d9b401"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1695,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 500,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "8d9248bdc9bb21b4b17d672c99355c0cbcba4fc98d0789d53f4e3b51fc59ec32"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "2e3c938591f67d853198c35c02f8fac949f6c79ab4f6becf40f54066838f0467"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "db7877b9b6561f3eb62b9057715297633605918c9768e6dfb6870e8906c07657"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "3a561180ae5913eee2ab36a8b813960b674e5bb6ddaaf3b505de6b7606d266af"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2131,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 500,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "8d9248bdc9bb21b4b17d672c99355c0cbcba4fc98d0789d53f4e3b51fc59ec32"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "2e3c938591f67d853198c35c02f8fac949f6c79ab4f6becf40f54066838f0467"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "5dbcf9a2b268bebe7a38a5d8577e86573e2f998ae5a9685db9a11b9540b58186"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "117551146085af2383a7ffc51a696fa8e11e6334aaf9bd7c20d1e36e6789f450"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1558,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 500,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 375,
+            "action": 0,
+            "input": "249eff1f9639bc654381d9c0d2eb7d60bc25f7961898d3565cfb8e7fce04691b"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "f9f98175cbfbc934e7bbfeeee42aa98a64c833602a027e66cffffae5290ff846"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "76f8168b5f468509f40e290813481844635b682c03ac24aef221d880bc0fe5d2"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "b29a330329f5fd77be14ed61f9fa481b7bff5d441e93965ef7dc0ec8dea969d1"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "36dea3919525ffbaddb2249e78cdc8b09e6c055c8e6fe170bdb2b91e6bce9d10"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2117,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 500,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 292,
+            "action": 0,
+            "input": "c6e87b58c925f3d974f9aca9a7d425fa99b7431e825c083c6ed30120a32af8e5"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "1761a47e8eef4d5fa0b1897b9bcd31ee9f490206d7727d9de5c2b2d95335bd90"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "9b8cc505083654450aa3ad22889fb620d7130b6a10b15b5f469b14984a255452"
+          },
+          {
+            "ns": 334,
+            "action": 0,
+            "input": "5476f5975162603c4f93ed86826ccaeb4d44563323a4090b02da54b201f14f41"
+          },
+          {
+            "ns": 333,
+            "action": 0,
+            "input": "82aeb97059aca9d18e8007f1d9566f8ec67149d561e177e924c4e7548a333d27"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2047,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      }
+    ],
+    "probe": [
+      {
+        "steps": [
+          {
+            "ns": 18041,
+            "action": 0,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 2708,
+            "action": 0,
+            "input": "242a03a7672aa1e0600c04b17c7d018d2ef1f573d88d331d364190b55fd64de9"
+          },
+          {
+            "ns": 1584,
+            "action": 0,
+            "input": "75d2cf0c2757fb4cdc8fbc0f5482534bee2371956363cf2c6b5a5278b4592ae0"
+          },
+          {
+            "ns": 1208,
+            "action": 0,
+            "input": "dd8759b440e3a7b2da5ab79733dd4f819826ec59be0e2b3658a51dee5831e101"
+          },
+          {
+            "ns": 1250,
+            "action": 0,
+            "input": "03c648cb25499c424be8ed0f2b2e1952efb31f63c59f7f63d67ed40ae4f92239"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "2a549889c45e642d1c0cc6abb1db15cc270159fb2729d58d81383c6b5258599e"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2151,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1667,
+            "action": 1,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "7081a741f4e03a7d000bb439fefaf9bca6ba10590071c7992f003d04cd22aa8e"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "45585d0fbbae2ccef7df80286fb81f8399291ee1f792c8c81151c040639e230c"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "0879d15fa65f58838ec447d506bab66df0c41c312bdf6e8f6dc30110aa9b16ed"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "0476aa2e8b7df68655e50b142584997dbfc805cc8256a9a8bb20421b7018ddfc"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "dd9bf0fb9ca6f723a3806f87d73412d97be3790335b84829289de9b5703e1f06"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 1903,
+          "path": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1542,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "bae8e5706403ea20a5694d469205407d0b71235a263ac0fbc36a3329670c44f1"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "b656ebb124cbdcd5697954df443e4ef28e0eddf2df763d385f94f60d9b5c2574"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "d7e1a944ce023163ced07d13993942077616441f6934faf51ca49f35661a3a7a"
+          },
+          {
+            "ns": 959,
+            "action": 0,
+            "input": "3a302e72b7ee027b84e3bb17d4e8a6692a916265178abbcad65f797d63e39ca9"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2104,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1417,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "bae8e5706403ea20a5694d469205407d0b71235a263ac0fbc36a3329670c44f1"
+          },
+          {
+            "ns": 917,
+            "action": 1,
+            "input": "42f003ee3fedd6ff7819d42a7e3b82f43b8e1c69009c17c76ceef6fc2de724a0"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "f1e875e3a11ca2061abdc50a0b7541568de52422efabfc5f3f5d00782f12a886"
+          },
+          {
+            "ns": 917,
+            "action": 1,
+            "input": "bb9c71c8cbb01fcd02cfd0fc124983e8d2e40dc1e55837bbb55850f1d79b415d"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5088,
+          "correct": 2106,
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "inspected": [],
+          "interventions": [
+            3,
+            5
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1375,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 1084,
+            "action": 0,
+            "input": "0f0529de25c9b81ee33b3b53c3388031db1315630c335e4d0ef2c0f0ab4a8648"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "2bbd45d2b90fba9c67e8bd2c856764d8a744694ac3ebcc28e95635730ae4fd40"
+          },
+          {
+            "ns": 959,
+            "action": 0,
+            "input": "0b6b28fa860de528342c70fc87ea6ccdd7f7ad397f04fdc7ee4ac87da19c8eae"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "1a687a6a427b759f2ce21bc20bc3b93b4a6cb51c66005303a7082d3ea480dbd6"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2135,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1375,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 1084,
+            "action": 0,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "0f0529de25c9b81ee33b3b53c3388031db1315630c335e4d0ef2c0f0ab4a8648"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "2bbd45d2b90fba9c67e8bd2c856764d8a744694ac3ebcc28e95635730ae4fd40"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "d4106d921b936328fc820ec36458b7e0a478f8fb16db77a40d15f969dafbb8bc"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "bde99f3020c982b77a83cf7c0bd7f37d94d1340c09fbdd6f01be408e2eaf1354"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1789,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 959,
+            "action": 0,
+            "input": "c4da95d1fdcceaea6fe3fb7f68c6cbea27e4fb19be2666ef513a97486a82c99b"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "50726e886a592bef1a9f7e0b96a40fa408f05515864602c2367922b286d962c3"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "0cc152e2105fcc2685cb5e833d390f510cd4bdbd92549c7511c0be9a53afc552"
+          },
+          {
+            "ns": 959,
+            "action": 0,
+            "input": "dbda4a5aec1397b55875bc7519262690d5627e326412cf3e4f536796bcbe784c"
+          },
+          {
+            "ns": 917,
+            "action": 0,
+            "input": "b4042456ef396fc5eeb8d4e3690ae6109b24424da4f4a7d0c9fdef247a07a23d"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2145,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1375,
+            "action": 1,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "fc025f486588a43089708893c9f8a4d453d0970f5584d44d0e34a839795b1b1f"
+          },
+          {
+            "ns": 916,
+            "action": 1,
+            "input": "145ce12ae122dbbc1b7d7fb827fe8fae4b5c62911f784fa3488ae8546114b0e8"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5088,
+          "correct": 1709,
+          "path": [
+            1,
+            0,
+            1
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            2
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1458,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 1083,
+            "action": 0,
+            "input": "8d9248bdc9bb21b4b17d672c99355c0cbcba4fc98d0789d53f4e3b51fc59ec32"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "2e3c938591f67d853198c35c02f8fac949f6c79ab4f6becf40f54066838f0467"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "db7877b9b6561f3eb62b9057715297633605918c9768e6dfb6870e8906c07657"
+          },
+          {
+            "ns": 959,
+            "action": 0,
+            "input": "3a561180ae5913eee2ab36a8b813960b674e5bb6ddaaf3b505de6b7606d266af"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2131,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1417,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "8d9248bdc9bb21b4b17d672c99355c0cbcba4fc98d0789d53f4e3b51fc59ec32"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "2e3c938591f67d853198c35c02f8fac949f6c79ab4f6becf40f54066838f0467"
+          },
+          {
+            "ns": 917,
+            "action": 1,
+            "input": "5dbcf9a2b268bebe7a38a5d8577e86573e2f998ae5a9685db9a11b9540b58186"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "fd920192f73bc86ecbbb4ed0230b6bb5123c361c3a622fcfb4928ff82f3d0587"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 2115,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "inspected": [],
+          "interventions": [
+            4
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1541,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 1041,
+            "action": 0,
+            "input": "249eff1f9639bc654381d9c0d2eb7d60bc25f7961898d3565cfb8e7fce04691b"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "f9f98175cbfbc934e7bbfeeee42aa98a64c833602a027e66cffffae5290ff846"
+          },
+          {
+            "ns": 959,
+            "action": 0,
+            "input": "76f8168b5f468509f40e290813481844635b682c03ac24aef221d880bc0fe5d2"
+          },
+          {
+            "ns": 917,
+            "action": 0,
+            "input": "b29a330329f5fd77be14ed61f9fa481b7bff5d441e93965ef7dc0ec8dea969d1"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "36dea3919525ffbaddb2249e78cdc8b09e6c055c8e6fe170bdb2b91e6bce9d10"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2117,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1375,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 1000,
+            "action": 1,
+            "input": "c6e87b58c925f3d974f9aca9a7d425fa99b7431e825c083c6ed30120a32af8e5"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "8cc34edf3df6cddcdabd12a6f5ca76a8741aaf83b8da3cdd37cef134f0bc5d68"
+          },
+          {
+            "ns": 958,
+            "action": 0,
+            "input": "1341e73bf00696cd2b6887e1e19ce92722c02d6da64670aeac15783294313a28"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "4cbfdb5ce605306882e00e2e556ad3441a8aa14b758919c8d5accdd123b6d5da"
+          },
+          {
+            "ns": 1000,
+            "action": 0,
+            "input": "93f807a14ec200892be493cbad430a778470c6e705b75ede67bffdafbcab81dc"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 2103,
+          "path": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [],
+          "interventions": [
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      }
+    ],
+    "undo": [
+      {
+        "steps": [
+          {
+            "ns": 2667,
+            "action": 0,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 1291,
+            "action": 2,
+            "input": "242a03a7672aa1e0600c04b17c7d018d2ef1f573d88d331d364190b55fd64de9"
+          },
+          {
+            "ns": 1875,
+            "action": 0,
+            "input": "af3aa1cd3c77d06d3d3bb9cc66755be1e1594da7363e884c159eb1d1b04c340c"
+          },
+          {
+            "ns": 1416,
+            "action": 0,
+            "input": "d20d12564fe9a15798bb639efacf4ba54ab8490a174ecd6e603b9305818676ab"
+          },
+          {
+            "ns": 1209,
+            "action": 0,
+            "input": "d6916efbedada821ca3295f7c7d8740e18ced62225ee6bea31661b1c034804be"
+          },
+          {
+            "ns": 917,
+            "action": 2,
+            "input": "1efedd6a6e49f0851c6a117019d0253e549524754ec4b94068290fff0d853dec"
+          },
+          {
+            "ns": 1583,
+            "action": 0,
+            "input": "89b203d6b6993d7486e56b2b0d426b021143ba25a5829a8f74173c23e207e589"
+          },
+          {
+            "ns": 1542,
+            "action": 0,
+            "input": "e6add12eca9021a77d7adeb0e1b6f57338936eabc86f121acd1f8bf67f82da74"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2151,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1708,
+            "action": 1,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 958,
+            "action": 2,
+            "input": "7081a741f4e03a7d000bb439fefaf9bca6ba10590071c7992f003d04cd22aa8e"
+          },
+          {
+            "ns": 1375,
+            "action": 0,
+            "input": "cc01a949d6e8f164c2b0274e067f754fd7f7d8e6c7f2433c5637f8b36bd28870"
+          },
+          {
+            "ns": 1208,
+            "action": 0,
+            "input": "56654b8cc6138253d0045e9948f210f8a5873322582eb614c4fbb426f075288c"
+          },
+          {
+            "ns": 1166,
+            "action": 0,
+            "input": "698f35329018310dcfdd89c9a40637c7bd3956f84b04232c0cb657860fa30066"
+          },
+          {
+            "ns": 875,
+            "action": 2,
+            "input": "45db4472536dea908cf43e1d3df6f4b510dd54312c7a4491e6d753bbc0abdc1f"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "f479b71108d9098c01ee66572f8a365f5363774e60de6e8c9fead0ee754251d4"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "371171a5ab5d3b3c3b2bb67370345c05f77ea2ff829be30b001cba21bc1da2b1"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 1903,
+          "path": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1584,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 791,
+            "action": 2,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 1458,
+            "action": 0,
+            "input": "25afb1b197aa7681a8262a4ba610bf4fcc7b29fdcd3972fd68c52a5b8270d1e9"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "9df2c191aa939fa206a3882c059cce32223f2477b98ced042461f5499a113aff"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "d97c3ccc7af2de08b4f3b7c604d0188b076b6c3fb4d3f89589c9f92731248bec"
+          },
+          {
+            "ns": 708,
+            "action": 2,
+            "input": "323f0111f3e925f988506c0f1108f985268483200e014708d9beead3d17c4ccf"
+          },
+          {
+            "ns": 1417,
+            "action": 0,
+            "input": "f4b2a9458a7e7dce35ee49b78dac1c348119437b12b52a58a0f014779f6d92c0"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "eee1a2aa0c5e957f046f030a39b3f9358f096e3c32cd75cbfd8d525559937886"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2104,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1541,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 708,
+            "action": 2,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "25afb1b197aa7681a8262a4ba610bf4fcc7b29fdcd3972fd68c52a5b8270d1e9"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "9df2c191aa939fa206a3882c059cce32223f2477b98ced042461f5499a113aff"
+          },
+          {
+            "ns": 1041,
+            "action": 1,
+            "input": "2d4b96086e633ba4f9c4800898acb9c817a18ea9da626c68e91ed9c791fe9d69"
+          },
+          {
+            "ns": 750,
+            "action": 2,
+            "input": "93a1b9268f50234402b42d2e4ae8bfccac94916ccb1fd6a36fcc0033eb468a93"
+          },
+          {
+            "ns": 1375,
+            "action": 0,
+            "input": "6a6d7ee610ea7597fa4c2cc6eac9cdbbc79cbc1fc3c95dc0e8dc9886a8514fbd"
+          },
+          {
+            "ns": 1125,
+            "action": 1,
+            "input": "72c0ff6b37439406cecf56713fb33f63720f0dfbfca1eccf98eff78225c21c8a"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5088,
+          "correct": 2106,
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            3,
+            5
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1500,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 750,
+            "action": 2,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 1375,
+            "action": 0,
+            "input": "ce14d04f474e432b179d6bc15b327ad21b590f8d91884ab31619f2c355998d02"
+          },
+          {
+            "ns": 1083,
+            "action": 0,
+            "input": "405c5824aadbf92abc6294e2c3f0cd0513d3a1b53c640fecccc06c56b8d2c5df"
+          },
+          {
+            "ns": 1041,
+            "action": 0,
+            "input": "d194b9bccf9de4a29fcaaaf11366ed3dffc9e69cbfd27a4012e0c591f0708737"
+          },
+          {
+            "ns": 708,
+            "action": 2,
+            "input": "98b4c806b77c32d681954f599ac9700c4b02142403c5fb65fe3e79d84d8a26cb"
+          },
+          {
+            "ns": 1375,
+            "action": 0,
+            "input": "73731771a703395240b65bdee91413ec875da82e68445c94e5360d2d49a30f84"
+          },
+          {
+            "ns": 1084,
+            "action": 0,
+            "input": "78e4591cb0e127dae526addb0b6cb4d388fcce2268f8f6df2da21fc1c7761d92"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2135,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1584,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 792,
+            "action": 2,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 1458,
+            "action": 0,
+            "input": "ce14d04f474e432b179d6bc15b327ad21b590f8d91884ab31619f2c355998d02"
+          },
+          {
+            "ns": 1167,
+            "action": 0,
+            "input": "405c5824aadbf92abc6294e2c3f0cd0513d3a1b53c640fecccc06c56b8d2c5df"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "d194b9bccf9de4a29fcaaaf11366ed3dffc9e69cbfd27a4012e0c591f0708737"
+          },
+          {
+            "ns": 833,
+            "action": 2,
+            "input": "81e9362d6fbc38268a24ae9a402dbb70bcd3a34838125b40f036d3d6eb81b72f"
+          },
+          {
+            "ns": 1583,
+            "action": 0,
+            "input": "9ae3f1d57d5f53ac1295a2faafa56c28d39e35f12ad13c7c770c00d024713154"
+          },
+          {
+            "ns": 1250,
+            "action": 0,
+            "input": "140a332b30ad75bcbc2311e87045703e98f6873a7988a8c7551bd41d44b25029"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1789,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1542,
+            "action": 0,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 834,
+            "action": 2,
+            "input": "c4da95d1fdcceaea6fe3fb7f68c6cbea27e4fb19be2666ef513a97486a82c99b"
+          },
+          {
+            "ns": 1292,
+            "action": 0,
+            "input": "4010a57104213da9cd23256512cd779260719d873f5d8b740cb5042b9c233592"
+          },
+          {
+            "ns": 1250,
+            "action": 0,
+            "input": "8a86f35edb16e5c19968392d68caed692621240eeef0234259568c9b16d919b1"
+          },
+          {
+            "ns": 1084,
+            "action": 0,
+            "input": "1591f12469aed006a06b2c5d0c1c4d350817e38d01f0c951f8c663cd295c04a3"
+          },
+          {
+            "ns": 792,
+            "action": 2,
+            "input": "4b9f2dade04bb5989422cfa2e8bafacfcf590a1844549bfca55ff3808a7d946e"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "48cd88867f7638b444bd17148a82d8ff19cd70f2ab034a190276ea92e4d5f5ce"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "86a9587ad78c590f965a52ea58e0bcad32d613053f432e6bff8d43a10827179f"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2145,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1458,
+            "action": 1,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 750,
+            "action": 2,
+            "input": "fc025f486588a43089708893c9f8a4d453d0970f5584d44d0e34a839795b1b1f"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "427951320f45228b7e5a2ed0abef27d1ec05c58dde73ea9b5bf263f85f1fef9e"
+          },
+          {
+            "ns": 1167,
+            "action": 1,
+            "input": "1789c40434c23b4b3adbf963e6bc6743f730b1731aa8f8dd1864eeeeb12f36b6"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5088,
+          "correct": 1709,
+          "path": [
+            1,
+            0,
+            1
+          ],
+          "inspected": [
+            1
+          ],
+          "interventions": [
+            0,
+            2
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1875,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 917,
+            "action": 2,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 1667,
+            "action": 0,
+            "input": "65482be1b5214694c4196f9a6cac54e510443684844bfab202e5038b153124c6"
+          },
+          {
+            "ns": 1458,
+            "action": 0,
+            "input": "c419e43d76ebab6d6622ba18d1efd1301bec8860e63869ca0e7975ee94dc0a6f"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "6fdbc8da853a2726f2f547a95e9067776789b79904354f75fcdd10690b872d83"
+          },
+          {
+            "ns": 791,
+            "action": 2,
+            "input": "333dfe0fbfb408971229388e37522049f8c81b5206cebe12ab869a5a86eb4d8c"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "e8278f3711503348e6ae383042ebee236862b7ccf3f9a29c70cac921468d3215"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "bb5e479bd0f59ff1a03707aa74f80475b571dd71303564379ee7cc78e3f2f302"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2131,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1708,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 708,
+            "action": 2,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "65482be1b5214694c4196f9a6cac54e510443684844bfab202e5038b153124c6"
+          },
+          {
+            "ns": 1167,
+            "action": 0,
+            "input": "c419e43d76ebab6d6622ba18d1efd1301bec8860e63869ca0e7975ee94dc0a6f"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "6fdbc8da853a2726f2f547a95e9067776789b79904354f75fcdd10690b872d83"
+          },
+          {
+            "ns": 709,
+            "action": 2,
+            "input": "161225a7061203f0fd28c86839cf96e9f550d89da35bc84479590a1a9827b4c9"
+          },
+          {
+            "ns": 1125,
+            "action": 1,
+            "input": "c8416eb7910a7e3389e334e6656cc8ab936211ffc2c09aeb5c742418cac5b20b"
+          },
+          {
+            "ns": 1083,
+            "action": 0,
+            "input": "83c942d2291181e35467f51706e5b3c7cff56b31587d539495b0c86b6942d46c"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 2115,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            4
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1583,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 708,
+            "action": 2,
+            "input": "249eff1f9639bc654381d9c0d2eb7d60bc25f7961898d3565cfb8e7fce04691b"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "a6086ecd77bbb4c8be69cf8249bf5b284be1c0ac50db261921c3b3693fd7c971"
+          },
+          {
+            "ns": 1083,
+            "action": 0,
+            "input": "f27e02847bdda5e401136692b70042c0bcbabe63cb61a642d2a6c6ebc0f7faf9"
+          },
+          {
+            "ns": 1084,
+            "action": 0,
+            "input": "e4bc13f70927072f215f31895aae8f8e635aa5429307b5073a733eb013462b1d"
+          },
+          {
+            "ns": 750,
+            "action": 2,
+            "input": "dcbe2197b7f8d51385f4dacabd8dba4b137cba464cee1e20b738583deef03779"
+          },
+          {
+            "ns": 1333,
+            "action": 0,
+            "input": "2f1bf7d52a6eae51b60e8a42e2ff5a3e497556fd70158950de26cb8b33b9d74b"
+          },
+          {
+            "ns": 1083,
+            "action": 0,
+            "input": "ad4f17e46e677ff3b93d4da173ec93040f55c3df5d345ab714778fb2b6a4c692"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2117,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 1500,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 666,
+            "action": 2,
+            "input": "c6e87b58c925f3d974f9aca9a7d425fa99b7431e825c083c6ed30120a32af8e5"
+          },
+          {
+            "ns": 1167,
+            "action": 1,
+            "input": "c55e0decc18fe9410dba87d1679751c8de36b9664cd0c1036bb3ce3d314de928"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "6bd5bca7f2ea4eeef34b1f696db1bcdda1526b3d42654b01d33c1aef9eaac25d"
+          },
+          {
+            "ns": 1042,
+            "action": 0,
+            "input": "72a75aac181dc33039a778cf2a3a6b61f98597b11d62f05278947e2379977bad"
+          },
+          {
+            "ns": 791,
+            "action": 2,
+            "input": "d249cdfc5dcbbfbf9bf5c23c804383b14dcfff0b29540c694d634840bccd2324"
+          },
+          {
+            "ns": 1500,
+            "action": 0,
+            "input": "35865248871a29b0c35a636f92aca96e824ba3e77561c6678aca32d9686f1d7f"
+          },
+          {
+            "ns": 1125,
+            "action": 0,
+            "input": "e173d54525e309fae715b89ad6afc7fa9602d7ced388feafc13a31d85c960ba7"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 2103,
+          "path": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      }
+    ],
+    "ridge": [
+      {
+        "steps": [
+          {
+            "ns": 87375,
+            "action": 0,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 24667,
+            "action": 2,
+            "input": "242a03a7672aa1e0600c04b17c7d018d2ef1f573d88d331d364190b55fd64de9"
+          },
+          {
+            "ns": 21292,
+            "action": 0,
+            "input": "af3aa1cd3c77d06d3d3bb9cc66755be1e1594da7363e884c159eb1d1b04c340c"
+          },
+          {
+            "ns": 19959,
+            "action": 0,
+            "input": "d20d12564fe9a15798bb639efacf4ba54ab8490a174ecd6e603b9305818676ab"
+          },
+          {
+            "ns": 19833,
+            "action": 0,
+            "input": "d6916efbedada821ca3295f7c7d8740e18ced62225ee6bea31661b1c034804be"
+          },
+          {
+            "ns": 18667,
+            "action": 2,
+            "input": "1efedd6a6e49f0851c6a117019d0253e549524754ec4b94068290fff0d853dec"
+          },
+          {
+            "ns": 18792,
+            "action": 0,
+            "input": "89b203d6b6993d7486e56b2b0d426b021143ba25a5829a8f74173c23e207e589"
+          },
+          {
+            "ns": 18750,
+            "action": 0,
+            "input": "e6add12eca9021a77d7adeb0e1b6f57338936eabc86f121acd1f8bf67f82da74"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2151,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 34208,
+            "action": 4,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 27542,
+            "action": 2,
+            "input": "7c695d13832e85cebba59f0ed2326c303d912fe40fa5cb4bee65900b2eec15a7"
+          },
+          {
+            "ns": 23625,
+            "action": 0,
+            "input": "df49c20ccc3c90cc8e8fd7f2a0ec720acdf5b2190d56b91b7a6bd9f1cea93087"
+          },
+          {
+            "ns": 28209,
+            "action": 0,
+            "input": "6ebaa4fba4df71aeebc63a37d77753acecf1e48c7f383d5bf1fa0e46f47304de"
+          },
+          {
+            "ns": 20208,
+            "action": 0,
+            "input": "fd5d26ddbf334c2bfa0b2942eb162a69dbaa002d83f6829869b22e653e0e0878"
+          },
+          {
+            "ns": 18959,
+            "action": 2,
+            "input": "da68b632cf83cd5a33b4e4de84bbbf207628dbcefc0505370d3d3140202312a0"
+          },
+          {
+            "ns": 19125,
+            "action": 0,
+            "input": "98e3910a4b8106a4a03056c17f279da29fd722bf9d5c41ed15255860bf09cf5e"
+          },
+          {
+            "ns": 23125,
+            "action": 0,
+            "input": "6b3f227e71bb59e5957aa5783e73c28a106419128bffde7535d3cc70c882cb62"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2021,
+          "path": [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 20958,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 18584,
+            "action": 2,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 18667,
+            "action": 0,
+            "input": "25afb1b197aa7681a8262a4ba610bf4fcc7b29fdcd3972fd68c52a5b8270d1e9"
+          },
+          {
+            "ns": 18667,
+            "action": 0,
+            "input": "9df2c191aa939fa206a3882c059cce32223f2477b98ced042461f5499a113aff"
+          },
+          {
+            "ns": 18459,
+            "action": 0,
+            "input": "d97c3ccc7af2de08b4f3b7c604d0188b076b6c3fb4d3f89589c9f92731248bec"
+          },
+          {
+            "ns": 17916,
+            "action": 2,
+            "input": "323f0111f3e925f988506c0f1108f985268483200e014708d9beead3d17c4ccf"
+          },
+          {
+            "ns": 18583,
+            "action": 0,
+            "input": "f4b2a9458a7e7dce35ee49b78dac1c348119437b12b52a58a0f014779f6d92c0"
+          },
+          {
+            "ns": 18416,
+            "action": 0,
+            "input": "eee1a2aa0c5e957f046f030a39b3f9358f096e3c32cd75cbfd8d525559937886"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2104,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 20541,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 22083,
+            "action": 2,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 19542,
+            "action": 0,
+            "input": "25afb1b197aa7681a8262a4ba610bf4fcc7b29fdcd3972fd68c52a5b8270d1e9"
+          },
+          {
+            "ns": 18500,
+            "action": 0,
+            "input": "9df2c191aa939fa206a3882c059cce32223f2477b98ced042461f5499a113aff"
+          },
+          {
+            "ns": 18375,
+            "action": 1,
+            "input": "2d4b96086e633ba4f9c4800898acb9c817a18ea9da626c68e91ed9c791fe9d69"
+          },
+          {
+            "ns": 18084,
+            "action": 2,
+            "input": "93a1b9268f50234402b42d2e4ae8bfccac94916ccb1fd6a36fcc0033eb468a93"
+          },
+          {
+            "ns": 18458,
+            "action": 0,
+            "input": "6a6d7ee610ea7597fa4c2cc6eac9cdbbc79cbc1fc3c95dc0e8dc9886a8514fbd"
+          },
+          {
+            "ns": 18333,
+            "action": 1,
+            "input": "72c0ff6b37439406cecf56713fb33f63720f0dfbfca1eccf98eff78225c21c8a"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5088,
+          "correct": 2106,
+          "path": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            3,
+            5
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 19875,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 17833,
+            "action": 2,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 18417,
+            "action": 0,
+            "input": "ce14d04f474e432b179d6bc15b327ad21b590f8d91884ab31619f2c355998d02"
+          },
+          {
+            "ns": 18625,
+            "action": 0,
+            "input": "405c5824aadbf92abc6294e2c3f0cd0513d3a1b53c640fecccc06c56b8d2c5df"
+          },
+          {
+            "ns": 18291,
+            "action": 0,
+            "input": "d194b9bccf9de4a29fcaaaf11366ed3dffc9e69cbfd27a4012e0c591f0708737"
+          },
+          {
+            "ns": 17833,
+            "action": 2,
+            "input": "98b4c806b77c32d681954f599ac9700c4b02142403c5fb65fe3e79d84d8a26cb"
+          },
+          {
+            "ns": 18500,
+            "action": 0,
+            "input": "73731771a703395240b65bdee91413ec875da82e68445c94e5360d2d49a30f84"
+          },
+          {
+            "ns": 18375,
+            "action": 0,
+            "input": "78e4591cb0e127dae526addb0b6cb4d388fcce2268f8f6df2da21fc1c7761d92"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2135,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 19792,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 18000,
+            "action": 2,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 18416,
+            "action": 0,
+            "input": "ce14d04f474e432b179d6bc15b327ad21b590f8d91884ab31619f2c355998d02"
+          },
+          {
+            "ns": 18167,
+            "action": 0,
+            "input": "405c5824aadbf92abc6294e2c3f0cd0513d3a1b53c640fecccc06c56b8d2c5df"
+          },
+          {
+            "ns": 21542,
+            "action": 0,
+            "input": "d194b9bccf9de4a29fcaaaf11366ed3dffc9e69cbfd27a4012e0c591f0708737"
+          },
+          {
+            "ns": 17958,
+            "action": 2,
+            "input": "81e9362d6fbc38268a24ae9a402dbb70bcd3a34838125b40f036d3d6eb81b72f"
+          },
+          {
+            "ns": 18958,
+            "action": 0,
+            "input": "9ae3f1d57d5f53ac1295a2faafa56c28d39e35f12ad13c7c770c00d024713154"
+          },
+          {
+            "ns": 18291,
+            "action": 0,
+            "input": "140a332b30ad75bcbc2311e87045703e98f6873a7988a8c7551bd41d44b25029"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1789,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 19583,
+            "action": 0,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 17917,
+            "action": 2,
+            "input": "c4da95d1fdcceaea6fe3fb7f68c6cbea27e4fb19be2666ef513a97486a82c99b"
+          },
+          {
+            "ns": 18500,
+            "action": 0,
+            "input": "4010a57104213da9cd23256512cd779260719d873f5d8b740cb5042b9c233592"
+          },
+          {
+            "ns": 18334,
+            "action": 0,
+            "input": "8a86f35edb16e5c19968392d68caed692621240eeef0234259568c9b16d919b1"
+          },
+          {
+            "ns": 18208,
+            "action": 0,
+            "input": "1591f12469aed006a06b2c5d0c1c4d350817e38d01f0c951f8c663cd295c04a3"
+          },
+          {
+            "ns": 17833,
+            "action": 2,
+            "input": "4b9f2dade04bb5989422cfa2e8bafacfcf590a1844549bfca55ff3808a7d946e"
+          },
+          {
+            "ns": 18542,
+            "action": 0,
+            "input": "48cd88867f7638b444bd17148a82d8ff19cd70f2ab034a190276ea92e4d5f5ce"
+          },
+          {
+            "ns": 18250,
+            "action": 0,
+            "input": "86a9587ad78c590f965a52ea58e0bcad32d613053f432e6bff8d43a10827179f"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2145,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 19583,
+            "action": 4,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 18584,
+            "action": 2,
+            "input": "a7a5291a0aa31e41936a027de14a7e9ba2eb0e7f2875b42d97983b3ca036836f"
+          },
+          {
+            "ns": 18584,
+            "action": 0,
+            "input": "82863019388fcd62a4e841f18a733221a98be775a4a150de3284ce5ce2f1bdc7"
+          },
+          {
+            "ns": 18167,
+            "action": 1,
+            "input": "d6bcbd26b3a56dcb59ee517e17ea27d65368690e3cc482a082a8b8ad11e3c47a"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 1826,
+          "path": [
+            4,
+            0,
+            1
+          ],
+          "inspected": [
+            1
+          ],
+          "interventions": [
+            0,
+            2
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 19666,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 17792,
+            "action": 2,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 18291,
+            "action": 0,
+            "input": "65482be1b5214694c4196f9a6cac54e510443684844bfab202e5038b153124c6"
+          },
+          {
+            "ns": 18250,
+            "action": 0,
+            "input": "c419e43d76ebab6d6622ba18d1efd1301bec8860e63869ca0e7975ee94dc0a6f"
+          },
+          {
+            "ns": 18917,
+            "action": 0,
+            "input": "6fdbc8da853a2726f2f547a95e9067776789b79904354f75fcdd10690b872d83"
+          },
+          {
+            "ns": 22000,
+            "action": 2,
+            "input": "333dfe0fbfb408971229388e37522049f8c81b5206cebe12ab869a5a86eb4d8c"
+          },
+          {
+            "ns": 22416,
+            "action": 0,
+            "input": "e8278f3711503348e6ae383042ebee236862b7ccf3f9a29c70cac921468d3215"
+          },
+          {
+            "ns": 18250,
+            "action": 0,
+            "input": "bb5e479bd0f59ff1a03707aa74f80475b571dd71303564379ee7cc78e3f2f302"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2131,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 19708,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 17958,
+            "action": 2,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 18333,
+            "action": 0,
+            "input": "65482be1b5214694c4196f9a6cac54e510443684844bfab202e5038b153124c6"
+          },
+          {
+            "ns": 18250,
+            "action": 0,
+            "input": "c419e43d76ebab6d6622ba18d1efd1301bec8860e63869ca0e7975ee94dc0a6f"
+          },
+          {
+            "ns": 18417,
+            "action": 0,
+            "input": "6fdbc8da853a2726f2f547a95e9067776789b79904354f75fcdd10690b872d83"
+          },
+          {
+            "ns": 17709,
+            "action": 2,
+            "input": "161225a7061203f0fd28c86839cf96e9f550d89da35bc84479590a1a9827b4c9"
+          },
+          {
+            "ns": 18167,
+            "action": 6,
+            "input": "c8416eb7910a7e3389e334e6656cc8ab936211ffc2c09aeb5c742418cac5b20b"
+          },
+          {
+            "ns": 18250,
+            "action": 0,
+            "input": "9e73078000fd4fa7dfe5ae364489878c6bc5c71c0e003cd7dc413775dff27c1c"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 2122,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            4
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 19667,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 19166,
+            "action": 2,
+            "input": "249eff1f9639bc654381d9c0d2eb7d60bc25f7961898d3565cfb8e7fce04691b"
+          },
+          {
+            "ns": 18666,
+            "action": 0,
+            "input": "a6086ecd77bbb4c8be69cf8249bf5b284be1c0ac50db261921c3b3693fd7c971"
+          },
+          {
+            "ns": 18417,
+            "action": 0,
+            "input": "f27e02847bdda5e401136692b70042c0bcbabe63cb61a642d2a6c6ebc0f7faf9"
+          },
+          {
+            "ns": 18333,
+            "action": 0,
+            "input": "e4bc13f70927072f215f31895aae8f8e635aa5429307b5073a733eb013462b1d"
+          },
+          {
+            "ns": 17709,
+            "action": 2,
+            "input": "dcbe2197b7f8d51385f4dacabd8dba4b137cba464cee1e20b738583deef03779"
+          },
+          {
+            "ns": 18416,
+            "action": 0,
+            "input": "2f1bf7d52a6eae51b60e8a42e2ff5a3e497556fd70158950de26cb8b33b9d74b"
+          },
+          {
+            "ns": 18208,
+            "action": 0,
+            "input": "ad4f17e46e677ff3b93d4da173ec93040f55c3df5d345ab714778fb2b6a4c692"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2117,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 55458,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 25708,
+            "action": 2,
+            "input": "c6e87b58c925f3d974f9aca9a7d425fa99b7431e825c083c6ed30120a32af8e5"
+          },
+          {
+            "ns": 21542,
+            "action": 4,
+            "input": "c55e0decc18fe9410dba87d1679751c8de36b9664cd0c1036bb3ce3d314de928"
+          },
+          {
+            "ns": 20125,
+            "action": 0,
+            "input": "7a4bed1a2f256d733203298f1c1b128ed1a69a6bd9ff624ef484bfa9a295dd93"
+          },
+          {
+            "ns": 19417,
+            "action": 0,
+            "input": "9143bc1e5d6e3b7ed2600b44c25c3d8a0552c12e012911722f69264d37b44634"
+          },
+          {
+            "ns": 18459,
+            "action": 2,
+            "input": "23b13b25ebaa586c23decf841e0741ecb2ca328d29affd7e64145534764abd9d"
+          },
+          {
+            "ns": 23417,
+            "action": 0,
+            "input": "20d9d20c1a37eec20fa4ad975010cb89fecc0ffc6da029ed67cfeaae61da19a2"
+          },
+          {
+            "ns": 23000,
+            "action": 0,
+            "input": "8b922d8704a9593069f022f30004ff746e18b5672bf984aad6a78b8d8c27018b"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2066,
+          "path": [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      }
+    ],
+    "dqn801": [
+      {
+        "steps": [
+          {
+            "ns": 89250,
+            "action": 2,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 69417,
+            "action": 3,
+            "input": "64ff751328aa3cb13078559781e258318cb8f268b699088e4eb987561f341a2d"
+          },
+          {
+            "ns": 67750,
+            "action": 2,
+            "input": "677dcb0d4717c4390020020d050824dac9780c29d2460059ce4e4672c6f31a14"
+          },
+          {
+            "ns": 66875,
+            "action": 0,
+            "input": "aa376f48b403b3d9a2421db670328a91f1745e79098572bb0d1cbe08dc109bce"
+          },
+          {
+            "ns": 66709,
+            "action": 6,
+            "input": "830d30827edaa6598f8de9ff823c5162529a83e67d15464224feda53fd0d3e35"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 2211,
+          "path": [
+            3,
+            0,
+            6
+          ],
+          "inspected": [
+            0,
+            1
+          ],
+          "interventions": [
+            0,
+            2
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 68541,
+            "action": 1,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 66417,
+            "action": 7,
+            "input": "7081a741f4e03a7d000bb439fefaf9bca6ba10590071c7992f003d04cd22aa8e"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4816,
+          "correct": 2138,
+          "path": [
+            1,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67583,
+            "action": 2,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 66292,
+            "action": 2,
+            "input": "e2608914fe30e8ba5bdde3b96e87ebf278d0ada8bee5caa8f92bf24e9e5eaae7"
+          },
+          {
+            "ns": 68167,
+            "action": 3,
+            "input": "f5782a50bb9ea7d92761e2ff3eb307693a2bbc10a06a41318a18df6d8e63cff9"
+          },
+          {
+            "ns": 69666,
+            "action": 7,
+            "input": "3637248ed131ef900f8beb1ff1db9e9ebfeebeb37ba7bf58ea8d75ff73ba0655"
+          }
+        ],
+        "terminal": {
+          "updates": 4896,
+          "retained": 4896,
+          "correct": 2117,
+          "path": [
+            0,
+            3,
+            7
+          ],
+          "inspected": [
+            0
+          ],
+          "interventions": [
+            1
+          ],
+          "refused": 1,
+          "early_stop": true,
+          "saved": 224,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 68041,
+            "action": 2,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 66042,
+            "action": 2,
+            "input": "e2608914fe30e8ba5bdde3b96e87ebf278d0ada8bee5caa8f92bf24e9e5eaae7"
+          },
+          {
+            "ns": 66292,
+            "action": 3,
+            "input": "f5782a50bb9ea7d92761e2ff3eb307693a2bbc10a06a41318a18df6d8e63cff9"
+          },
+          {
+            "ns": 66125,
+            "action": 7,
+            "input": "3637248ed131ef900f8beb1ff1db9e9ebfeebeb37ba7bf58ea8d75ff73ba0655"
+          }
+        ],
+        "terminal": {
+          "updates": 4896,
+          "retained": 4896,
+          "correct": 2117,
+          "path": [
+            0,
+            3,
+            7
+          ],
+          "inspected": [
+            0
+          ],
+          "interventions": [
+            1
+          ],
+          "refused": 1,
+          "early_stop": true,
+          "saved": 224,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67417,
+            "action": 2,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 66041,
+            "action": 3,
+            "input": "2c5862bf1d4ea1a22489515337b29bc557d97571ca2800566bba5afbd64d280c"
+          },
+          {
+            "ns": 65875,
+            "action": 2,
+            "input": "523d2e23a58fb81182fe635d62361df1600b0f319fcd7a71891e057c9918d95f"
+          },
+          {
+            "ns": 66125,
+            "action": 0,
+            "input": "ab7cb5d3a91fe1692e525692adec3e9fb71535abcd6389d574c58daca17bd125"
+          },
+          {
+            "ns": 66375,
+            "action": 2,
+            "input": "248fba0d4e8a88c1f0961b7dc3b227872e591ac807409dee55d99ed85f1ca7d2"
+          },
+          {
+            "ns": 66167,
+            "action": 7,
+            "input": "1f6b6e325ee7f53cf91a60ac68aa2303cbc4e219e04064f9723ae916d4457c2f"
+          }
+        ],
+        "terminal": {
+          "updates": 4960,
+          "retained": 4960,
+          "correct": 2158,
+          "path": [
+            3,
+            0,
+            0,
+            7
+          ],
+          "inspected": [
+            0,
+            1
+          ],
+          "interventions": [
+            0
+          ],
+          "refused": 1,
+          "early_stop": true,
+          "saved": 160,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 76375,
+            "action": 2,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 66000,
+            "action": 3,
+            "input": "2c5862bf1d4ea1a22489515337b29bc557d97571ca2800566bba5afbd64d280c"
+          },
+          {
+            "ns": 66000,
+            "action": 2,
+            "input": "523d2e23a58fb81182fe635d62361df1600b0f319fcd7a71891e057c9918d95f"
+          },
+          {
+            "ns": 65917,
+            "action": 0,
+            "input": "ab7cb5d3a91fe1692e525692adec3e9fb71535abcd6389d574c58daca17bd125"
+          },
+          {
+            "ns": 66125,
+            "action": 2,
+            "input": "248fba0d4e8a88c1f0961b7dc3b227872e591ac807409dee55d99ed85f1ca7d2"
+          },
+          {
+            "ns": 66041,
+            "action": 7,
+            "input": "1f6b6e325ee7f53cf91a60ac68aa2303cbc4e219e04064f9723ae916d4457c2f"
+          }
+        ],
+        "terminal": {
+          "updates": 4960,
+          "retained": 4960,
+          "correct": 2158,
+          "path": [
+            3,
+            0,
+            0,
+            7
+          ],
+          "inspected": [
+            0,
+            1
+          ],
+          "interventions": [
+            0
+          ],
+          "refused": 1,
+          "early_stop": true,
+          "saved": 160,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67417,
+            "action": 3,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 67209,
+            "action": 0,
+            "input": "4aa077c0036ce177ea4793f268e81183f4a247100ecae7e8ce27e7048dca10e1"
+          },
+          {
+            "ns": 65958,
+            "action": 2,
+            "input": "e9ec2d53410368e4a30e547c640e0f6fa5fa3e4c31b2cb9f015e82f53f36c4e7"
+          },
+          {
+            "ns": 65917,
+            "action": 0,
+            "input": "44fdde82d0926454b5820bff727ce8848ddd6325b0333a44f83ba4589811f452"
+          },
+          {
+            "ns": 66042,
+            "action": 2,
+            "input": "944d6e63da02a0b1061ea52f53dd2b55c97e370db3ab0ab9c4a43d24fbc15551"
+          },
+          {
+            "ns": 74417,
+            "action": 5,
+            "input": "ad96d310d3d880266c235208a0496c1c4da8c6df7d5ee1cb1f610d00807ccbce"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2184,
+          "path": [
+            3,
+            0,
+            0,
+            5
+          ],
+          "inspected": [
+            2,
+            3
+          ],
+          "interventions": [
+            0,
+            3
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 75125,
+            "action": 1,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 66083,
+            "action": 2,
+            "input": "fc025f486588a43089708893c9f8a4d453d0970f5584d44d0e34a839795b1b1f"
+          },
+          {
+            "ns": 65958,
+            "action": 2,
+            "input": "427951320f45228b7e5a2ed0abef27d1ec05c58dde73ea9b5bf263f85f1fef9e"
+          },
+          {
+            "ns": 66000,
+            "action": 1,
+            "input": "9c6e319a7672ef8d8e3e81b86e66f5e84cdfe4ae1cb84f00fa9c580642dd25f3"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5088,
+          "correct": 1709,
+          "path": [
+            1,
+            0,
+            1
+          ],
+          "inspected": [
+            1
+          ],
+          "interventions": [
+            0,
+            2
+          ],
+          "refused": 1,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67208,
+            "action": 2,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 73125,
+            "action": 2,
+            "input": "af1b6ae9108506155ec656e9df11481dfe054f0dd20697c6f0f3408e045b7d98"
+          },
+          {
+            "ns": 77500,
+            "action": 2,
+            "input": "8593509d94d738895ae741f0cec05836ed9f23547aced26eb904d5f61104a8de"
+          },
+          {
+            "ns": 68834,
+            "action": 2,
+            "input": "ee1706f7142618e259d5b63198745a64872dc732839f542e9f81673fe618f008"
+          },
+          {
+            "ns": 67125,
+            "action": 3,
+            "input": "569334be066497afc5bfd424465d8d00a23b2dc34e1abdd0dbf856d8a8b62a86"
+          },
+          {
+            "ns": 66750,
+            "action": 7,
+            "input": "c1bb24ad0caca0e971a6ea0c594ffd7e11337226468fcde8654ebb99a90741ea"
+          }
+        ],
+        "terminal": {
+          "updates": 4960,
+          "retained": 4960,
+          "correct": 2172,
+          "path": [
+            0,
+            0,
+            3,
+            7
+          ],
+          "inspected": [
+            0,
+            1
+          ],
+          "interventions": [
+            2
+          ],
+          "refused": 2,
+          "early_stop": true,
+          "saved": 160,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 69292,
+            "action": 2,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 66542,
+            "action": 2,
+            "input": "af1b6ae9108506155ec656e9df11481dfe054f0dd20697c6f0f3408e045b7d98"
+          },
+          {
+            "ns": 66500,
+            "action": 2,
+            "input": "8593509d94d738895ae741f0cec05836ed9f23547aced26eb904d5f61104a8de"
+          },
+          {
+            "ns": 66125,
+            "action": 2,
+            "input": "ee1706f7142618e259d5b63198745a64872dc732839f542e9f81673fe618f008"
+          },
+          {
+            "ns": 66041,
+            "action": 3,
+            "input": "569334be066497afc5bfd424465d8d00a23b2dc34e1abdd0dbf856d8a8b62a86"
+          },
+          {
+            "ns": 66000,
+            "action": 7,
+            "input": "c1bb24ad0caca0e971a6ea0c594ffd7e11337226468fcde8654ebb99a90741ea"
+          }
+        ],
+        "terminal": {
+          "updates": 4960,
+          "retained": 4960,
+          "correct": 2172,
+          "path": [
+            0,
+            0,
+            3,
+            7
+          ],
+          "inspected": [
+            0,
+            1
+          ],
+          "interventions": [
+            2
+          ],
+          "refused": 2,
+          "early_stop": true,
+          "saved": 160,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67917,
+            "action": 2,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 66167,
+            "action": 3,
+            "input": "ee86ad3796cca245186e9112d1f1c36515a0d7256f0f7af4f6050f339c553ade"
+          },
+          {
+            "ns": 69667,
+            "action": 2,
+            "input": "542b47ca16a8caf009515de55306720abf219e39762ec1d7d6d59ff4c2361d0b"
+          },
+          {
+            "ns": 67875,
+            "action": 0,
+            "input": "2a03009619954c8dad4099fc61a6d10bea0ff58dab13a09db2ac2599938441cc"
+          },
+          {
+            "ns": 66667,
+            "action": 2,
+            "input": "e0eb6a0a03a76c00875d04f3f7455ce9ebade98ff5b06ec815fd93b0be47305f"
+          },
+          {
+            "ns": 65709,
+            "action": 7,
+            "input": "c41f84a23a095521ff06e7cde29b1da3b6335f607466929f2fb7037dc6d202d4"
+          }
+        ],
+        "terminal": {
+          "updates": 4960,
+          "retained": 4960,
+          "correct": 2125,
+          "path": [
+            3,
+            0,
+            0,
+            7
+          ],
+          "inspected": [
+            0,
+            1
+          ],
+          "interventions": [
+            0
+          ],
+          "refused": 1,
+          "early_stop": true,
+          "saved": 160,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 74958,
+            "action": 2,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 64791,
+            "action": 3,
+            "input": "ee86ad3796cca245186e9112d1f1c36515a0d7256f0f7af4f6050f339c553ade"
+          },
+          {
+            "ns": 72416,
+            "action": 1,
+            "input": "a2ce195a5cb82dcca3ea547f19b758146fa68246982c5ee65482a934ccc713ef"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 2160,
+          "path": [
+            3,
+            1
+          ],
+          "inspected": [
+            0
+          ],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      }
+    ],
+    "ppo801": [
+      {
+        "steps": [
+          {
+            "ns": 69875,
+            "action": 3,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 65708,
+            "action": 3,
+            "input": "0f12f660020bf3b71706c0c3e15713a692f6f11064407d26a564ab574528bcb2"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2216,
+          "path": [
+            3,
+            3
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 66042,
+            "action": 1,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 66458,
+            "action": 7,
+            "input": "7081a741f4e03a7d000bb439fefaf9bca6ba10590071c7992f003d04cd22aa8e"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4816,
+          "correct": 2138,
+          "path": [
+            1,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 64208,
+            "action": 3,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 67916,
+            "action": 5,
+            "input": "05376694210c1ba0023bc3d958b3d82cc22f43ee0b74653f6fb6fb6935d0ba93"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2176,
+          "path": [
+            3,
+            5
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 64292,
+            "action": 3,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 68417,
+            "action": 5,
+            "input": "05376694210c1ba0023bc3d958b3d82cc22f43ee0b74653f6fb6fb6935d0ba93"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2162,
+          "path": [
+            3,
+            5
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 81708,
+            "action": 3,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 74625,
+            "action": 5,
+            "input": "64a61d0a86e6b1533784f937e87f43b8818fa7342c437c9871506308ae991197"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2194,
+          "path": [
+            3,
+            5
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 64542,
+            "action": 3,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 69875,
+            "action": 5,
+            "input": "64a61d0a86e6b1533784f937e87f43b8818fa7342c437c9871506308ae991197"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2113,
+          "path": [
+            3,
+            5
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 64291,
+            "action": 3,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 66708,
+            "action": 5,
+            "input": "4aa077c0036ce177ea4793f268e81183f4a247100ecae7e8ce27e7048dca10e1"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2193,
+          "path": [
+            3,
+            5
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 64584,
+            "action": 1,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 63166,
+            "action": 7,
+            "input": "fc025f486588a43089708893c9f8a4d453d0970f5584d44d0e34a839795b1b1f"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4816,
+          "correct": 2111,
+          "path": [
+            1,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 65917,
+            "action": 3,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 74625,
+            "action": 7,
+            "input": "e2f1593da5dfc9d0fab9a28a2446d14a08cb14524d255e78a23076446986454e"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2196,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 66000,
+            "action": 3,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 75375,
+            "action": 7,
+            "input": "e2f1593da5dfc9d0fab9a28a2446d14a08cb14524d255e78a23076446986454e"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2196,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 66334,
+            "action": 3,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 74500,
+            "action": 5,
+            "input": "2db6da87515ae4787afc6cb0f5592cbbdaf0a068d245813ce7ed113cd82aba2a"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2174,
+          "path": [
+            3,
+            5
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 66375,
+            "action": 3,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 70792,
+            "action": 1,
+            "input": "9123b72d44238b5bea6f51e6bfeffe30483346878d106cbf4a143c02ff262d65"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5104,
+          "correct": 2160,
+          "path": [
+            3,
+            1
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      }
+    ],
+    "dual801": [
+      {
+        "steps": [
+          {
+            "ns": 70041,
+            "action": 3,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 69000,
+            "action": 7,
+            "input": "0f12f660020bf3b71706c0c3e15713a692f6f11064407d26a564ab574528bcb2"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2177,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 73167,
+            "action": 6,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 69750,
+            "action": 7,
+            "input": "782a4996ac25bd458cebc66cf86207da94fa69e4dae15033b3751a9671b92efc"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4768,
+          "correct": 2142,
+          "path": [
+            6,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 70084,
+            "action": 3,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 77958,
+            "action": 4,
+            "input": "05376694210c1ba0023bc3d958b3d82cc22f43ee0b74653f6fb6fb6935d0ba93"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2144,
+          "path": [
+            3,
+            4
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 66167,
+            "action": 3,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 65417,
+            "action": 4,
+            "input": "05376694210c1ba0023bc3d958b3d82cc22f43ee0b74653f6fb6fb6935d0ba93"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1914,
+          "path": [
+            3,
+            4
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 73375,
+            "action": 3,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 65334,
+            "action": 7,
+            "input": "64a61d0a86e6b1533784f937e87f43b8818fa7342c437c9871506308ae991197"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2176,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 66458,
+            "action": 3,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 74292,
+            "action": 7,
+            "input": "64a61d0a86e6b1533784f937e87f43b8818fa7342c437c9871506308ae991197"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2176,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 71667,
+            "action": 3,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 65459,
+            "action": 7,
+            "input": "4aa077c0036ce177ea4793f268e81183f4a247100ecae7e8ce27e7048dca10e1"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2136,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 73542,
+            "action": 6,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 66125,
+            "action": 7,
+            "input": "e1710549563a30c431b751d6caa71300f10530de7bc26ca565f3ebeee07e53f4"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4768,
+          "correct": 2103,
+          "path": [
+            6,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67250,
+            "action": 3,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 65958,
+            "action": 4,
+            "input": "e2f1593da5dfc9d0fab9a28a2446d14a08cb14524d255e78a23076446986454e"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2185,
+          "path": [
+            3,
+            4
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 75916,
+            "action": 3,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 73416,
+            "action": 4,
+            "input": "e2f1593da5dfc9d0fab9a28a2446d14a08cb14524d255e78a23076446986454e"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2117,
+          "path": [
+            3,
+            4
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 71458,
+            "action": 3,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 65917,
+            "action": 7,
+            "input": "2db6da87515ae4787afc6cb0f5592cbbdaf0a068d245813ce7ed113cd82aba2a"
+          }
+        ],
+        "terminal": {
+          "updates": 4832,
+          "retained": 4832,
+          "correct": 2155,
+          "path": [
+            3,
+            7
+          ],
+          "inspected": [],
+          "interventions": [
+            0
+          ],
+          "refused": 0,
+          "early_stop": true,
+          "saved": 288,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67166,
+            "action": 3,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 66042,
+            "action": 6,
+            "input": "9123b72d44238b5bea6f51e6bfeffe30483346878d106cbf4a143c02ff262d65"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 2160,
+          "path": [
+            3,
+            6
+          ],
+          "inspected": [],
+          "interventions": [
+            0,
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      }
+    ],
+    "gated801": [
+      {
+        "steps": [
+          {
+            "ns": 74500,
+            "action": 0,
+            "input": "dca545315cc6d61b8173b7c0ecbd2ca15f46721b8860db76a55d8a17ba7fa899"
+          },
+          {
+            "ns": 75167,
+            "action": 2,
+            "input": "242a03a7672aa1e0600c04b17c7d018d2ef1f573d88d331d364190b55fd64de9"
+          },
+          {
+            "ns": 79625,
+            "action": 0,
+            "input": "af3aa1cd3c77d06d3d3bb9cc66755be1e1594da7363e884c159eb1d1b04c340c"
+          },
+          {
+            "ns": 71459,
+            "action": 0,
+            "input": "d20d12564fe9a15798bb639efacf4ba54ab8490a174ecd6e603b9305818676ab"
+          },
+          {
+            "ns": 66583,
+            "action": 0,
+            "input": "d6916efbedada821ca3295f7c7d8740e18ced62225ee6bea31661b1c034804be"
+          },
+          {
+            "ns": 66209,
+            "action": 2,
+            "input": "1efedd6a6e49f0851c6a117019d0253e549524754ec4b94068290fff0d853dec"
+          },
+          {
+            "ns": 66708,
+            "action": 0,
+            "input": "89b203d6b6993d7486e56b2b0d426b021143ba25a5829a8f74173c23e207e589"
+          },
+          {
+            "ns": 66917,
+            "action": 0,
+            "input": "e6add12eca9021a77d7adeb0e1b6f57338936eabc86f121acd1f8bf67f82da74"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2151,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 149042,
+            "action": 6,
+            "input": "272e059f828e2633f8eb105178a765394c63558beae7a09ab41e75f481419abf"
+          },
+          {
+            "ns": 80500,
+            "action": 2,
+            "input": "782a4996ac25bd458cebc66cf86207da94fa69e4dae15033b3751a9671b92efc"
+          },
+          {
+            "ns": 68708,
+            "action": 0,
+            "input": "cbc55e6f47e1dc790bee9593cd6f5acf180cef1f25badd8b39231971d306427e"
+          },
+          {
+            "ns": 66417,
+            "action": 0,
+            "input": "a0c5a9ff1685ea8bf06da332db04b9b43c4b842b2d4d8a8eac5e3a9eeb7a83c5"
+          },
+          {
+            "ns": 66000,
+            "action": 0,
+            "input": "5cff33b2554be6e6c46b8db4a674d7f404409f9a50ca3642d4497f3b4e806761"
+          },
+          {
+            "ns": 70916,
+            "action": 2,
+            "input": "babae3858a6bf1ef84100078cc681598c757100ea62dbb20916523002a2a779f"
+          },
+          {
+            "ns": 65209,
+            "action": 0,
+            "input": "ac059f04589514df62554e46e3fae3860cf4c41e36cb593d6ce70e00b78753c7"
+          },
+          {
+            "ns": 64875,
+            "action": 3,
+            "input": "467cc9434c3b2621ab4439fdbe264938df761a11318567f9e6c2fec8c44d18f3"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 1893,
+          "path": [
+            6,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            0,
+            5
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67791,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 64458,
+            "action": 2,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 65083,
+            "action": 0,
+            "input": "25afb1b197aa7681a8262a4ba610bf4fcc7b29fdcd3972fd68c52a5b8270d1e9"
+          },
+          {
+            "ns": 65000,
+            "action": 0,
+            "input": "9df2c191aa939fa206a3882c059cce32223f2477b98ced042461f5499a113aff"
+          },
+          {
+            "ns": 68458,
+            "action": 0,
+            "input": "d97c3ccc7af2de08b4f3b7c604d0188b076b6c3fb4d3f89589c9f92731248bec"
+          },
+          {
+            "ns": 64083,
+            "action": 2,
+            "input": "323f0111f3e925f988506c0f1108f985268483200e014708d9beead3d17c4ccf"
+          },
+          {
+            "ns": 64375,
+            "action": 0,
+            "input": "f4b2a9458a7e7dce35ee49b78dac1c348119437b12b52a58a0f014779f6d92c0"
+          },
+          {
+            "ns": 64750,
+            "action": 0,
+            "input": "eee1a2aa0c5e957f046f030a39b3f9358f096e3c32cd75cbfd8d525559937886"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2104,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 69917,
+            "action": 0,
+            "input": "e8530352f95c3ad8f0636afd807acb034386bf4c33030cd77fb4cffb34dc27dd"
+          },
+          {
+            "ns": 64209,
+            "action": 2,
+            "input": "28041489bc6d7f102a3965a17105a5d29f6d040ffce26263527f8e656c1287a1"
+          },
+          {
+            "ns": 64375,
+            "action": 0,
+            "input": "25afb1b197aa7681a8262a4ba610bf4fcc7b29fdcd3972fd68c52a5b8270d1e9"
+          },
+          {
+            "ns": 64584,
+            "action": 0,
+            "input": "9df2c191aa939fa206a3882c059cce32223f2477b98ced042461f5499a113aff"
+          },
+          {
+            "ns": 64333,
+            "action": 6,
+            "input": "2d4b96086e633ba4f9c4800898acb9c817a18ea9da626c68e91ed9c791fe9d69"
+          },
+          {
+            "ns": 63958,
+            "action": 2,
+            "input": "62514ea20bf3f77bf9d6eac09716e12c2064a7225e3fd779591a359faea4991e"
+          },
+          {
+            "ns": 64459,
+            "action": 0,
+            "input": "42e59ed6e68d887d12fea9be5c41728ff0213671c0173de5be62528c0cd63f13"
+          },
+          {
+            "ns": 64167,
+            "action": 6,
+            "input": "bd02048c90a00e106a2093a652acaac7957578d6fd52cce02ae362e24b9ff5f3"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 4992,
+          "correct": 2109,
+          "path": [
+            0,
+            0,
+            0,
+            6,
+            0,
+            6
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            3,
+            5
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 65625,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 63833,
+            "action": 2,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 64125,
+            "action": 0,
+            "input": "ce14d04f474e432b179d6bc15b327ad21b590f8d91884ab31619f2c355998d02"
+          },
+          {
+            "ns": 64125,
+            "action": 0,
+            "input": "405c5824aadbf92abc6294e2c3f0cd0513d3a1b53c640fecccc06c56b8d2c5df"
+          },
+          {
+            "ns": 65000,
+            "action": 0,
+            "input": "d194b9bccf9de4a29fcaaaf11366ed3dffc9e69cbfd27a4012e0c591f0708737"
+          },
+          {
+            "ns": 67709,
+            "action": 2,
+            "input": "98b4c806b77c32d681954f599ac9700c4b02142403c5fb65fe3e79d84d8a26cb"
+          },
+          {
+            "ns": 64375,
+            "action": 0,
+            "input": "73731771a703395240b65bdee91413ec875da82e68445c94e5360d2d49a30f84"
+          },
+          {
+            "ns": 64042,
+            "action": 0,
+            "input": "78e4591cb0e127dae526addb0b6cb4d388fcce2268f8f6df2da21fc1c7761d92"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2135,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 66875,
+            "action": 0,
+            "input": "9ae2ddba9e8a7d68964d33975cec6cd8eed0f5f8e539e18e5512787d5ead1ae4"
+          },
+          {
+            "ns": 66125,
+            "action": 2,
+            "input": "c3dcd1dee92e3971f72771ee2d4e423159c11efea18103bfee3e1809fcca1c41"
+          },
+          {
+            "ns": 65459,
+            "action": 0,
+            "input": "ce14d04f474e432b179d6bc15b327ad21b590f8d91884ab31619f2c355998d02"
+          },
+          {
+            "ns": 64000,
+            "action": 0,
+            "input": "405c5824aadbf92abc6294e2c3f0cd0513d3a1b53c640fecccc06c56b8d2c5df"
+          },
+          {
+            "ns": 63875,
+            "action": 0,
+            "input": "d194b9bccf9de4a29fcaaaf11366ed3dffc9e69cbfd27a4012e0c591f0708737"
+          },
+          {
+            "ns": 64041,
+            "action": 2,
+            "input": "81e9362d6fbc38268a24ae9a402dbb70bcd3a34838125b40f036d3d6eb81b72f"
+          },
+          {
+            "ns": 64542,
+            "action": 0,
+            "input": "9ae3f1d57d5f53ac1295a2faafa56c28d39e35f12ad13c7c770c00d024713154"
+          },
+          {
+            "ns": 64167,
+            "action": 0,
+            "input": "140a332b30ad75bcbc2311e87045703e98f6873a7988a8c7551bd41d44b25029"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 1789,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 75125,
+            "action": 0,
+            "input": "52ef42b1e6c6bce43603be5eb0db5a637191c9b53720cbf23363e3ac52c9cd35"
+          },
+          {
+            "ns": 65209,
+            "action": 2,
+            "input": "c4da95d1fdcceaea6fe3fb7f68c6cbea27e4fb19be2666ef513a97486a82c99b"
+          },
+          {
+            "ns": 64333,
+            "action": 0,
+            "input": "4010a57104213da9cd23256512cd779260719d873f5d8b740cb5042b9c233592"
+          },
+          {
+            "ns": 64375,
+            "action": 0,
+            "input": "8a86f35edb16e5c19968392d68caed692621240eeef0234259568c9b16d919b1"
+          },
+          {
+            "ns": 65167,
+            "action": 0,
+            "input": "1591f12469aed006a06b2c5d0c1c4d350817e38d01f0c951f8c663cd295c04a3"
+          },
+          {
+            "ns": 66959,
+            "action": 2,
+            "input": "4b9f2dade04bb5989422cfa2e8bafacfcf590a1844549bfca55ff3808a7d946e"
+          },
+          {
+            "ns": 66875,
+            "action": 0,
+            "input": "48cd88867f7638b444bd17148a82d8ff19cd70f2ab034a190276ea92e4d5f5ce"
+          },
+          {
+            "ns": 66333,
+            "action": 0,
+            "input": "86a9587ad78c590f965a52ea58e0bcad32d613053f432e6bff8d43a10827179f"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2145,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 67916,
+            "action": 6,
+            "input": "ccaa913b99774e95ea4ea1da7a71a5ed843a10d5b4c069136e4f0292128a49ee"
+          },
+          {
+            "ns": 65958,
+            "action": 2,
+            "input": "e1710549563a30c431b751d6caa71300f10530de7bc26ca565f3ebeee07e53f4"
+          },
+          {
+            "ns": 78459,
+            "action": 0,
+            "input": "dbbcb0a538555e73f97f474550b9400e4f38e4d5edb03b5bf2b067fb6c748109"
+          },
+          {
+            "ns": 66291,
+            "action": 6,
+            "input": "9853efc0419c9faad15515c3ab34741635e1763c9beb4a00751386bd6a3647dc"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 4992,
+          "correct": 1732,
+          "path": [
+            6,
+            0,
+            6
+          ],
+          "inspected": [
+            1
+          ],
+          "interventions": [
+            0,
+            2
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 78542,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 66750,
+            "action": 2,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 68792,
+            "action": 0,
+            "input": "65482be1b5214694c4196f9a6cac54e510443684844bfab202e5038b153124c6"
+          },
+          {
+            "ns": 64125,
+            "action": 0,
+            "input": "c419e43d76ebab6d6622ba18d1efd1301bec8860e63869ca0e7975ee94dc0a6f"
+          },
+          {
+            "ns": 63958,
+            "action": 0,
+            "input": "6fdbc8da853a2726f2f547a95e9067776789b79904354f75fcdd10690b872d83"
+          },
+          {
+            "ns": 63750,
+            "action": 2,
+            "input": "333dfe0fbfb408971229388e37522049f8c81b5206cebe12ab869a5a86eb4d8c"
+          },
+          {
+            "ns": 64209,
+            "action": 0,
+            "input": "e8278f3711503348e6ae383042ebee236862b7ccf3f9a29c70cac921468d3215"
+          },
+          {
+            "ns": 64167,
+            "action": 0,
+            "input": "bb5e479bd0f59ff1a03707aa74f80475b571dd71303564379ee7cc78e3f2f302"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2131,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 65291,
+            "action": 0,
+            "input": "8c4dcd04d81045e5b439561c4fd096e336347494887e75b777301813fd11deb4"
+          },
+          {
+            "ns": 63625,
+            "action": 2,
+            "input": "f6bb931a6e6f88b79f8aa16138eec9fa049b9d83ea5647380e7f7a7e7267a855"
+          },
+          {
+            "ns": 64000,
+            "action": 0,
+            "input": "65482be1b5214694c4196f9a6cac54e510443684844bfab202e5038b153124c6"
+          },
+          {
+            "ns": 64208,
+            "action": 0,
+            "input": "c419e43d76ebab6d6622ba18d1efd1301bec8860e63869ca0e7975ee94dc0a6f"
+          },
+          {
+            "ns": 67792,
+            "action": 0,
+            "input": "6fdbc8da853a2726f2f547a95e9067776789b79904354f75fcdd10690b872d83"
+          },
+          {
+            "ns": 63792,
+            "action": 2,
+            "input": "161225a7061203f0fd28c86839cf96e9f550d89da35bc84479590a1a9827b4c9"
+          },
+          {
+            "ns": 63958,
+            "action": 6,
+            "input": "c8416eb7910a7e3389e334e6656cc8ab936211ffc2c09aeb5c742418cac5b20b"
+          },
+          {
+            "ns": 64000,
+            "action": 0,
+            "input": "9e73078000fd4fa7dfe5ae364489878c6bc5c71c0e003cd7dc413775dff27c1c"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 2122,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            4
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 65375,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 63583,
+            "action": 2,
+            "input": "249eff1f9639bc654381d9c0d2eb7d60bc25f7961898d3565cfb8e7fce04691b"
+          },
+          {
+            "ns": 64083,
+            "action": 0,
+            "input": "a6086ecd77bbb4c8be69cf8249bf5b284be1c0ac50db261921c3b3693fd7c971"
+          },
+          {
+            "ns": 63625,
+            "action": 0,
+            "input": "f27e02847bdda5e401136692b70042c0bcbabe63cb61a642d2a6c6ebc0f7faf9"
+          },
+          {
+            "ns": 63916,
+            "action": 0,
+            "input": "e4bc13f70927072f215f31895aae8f8e635aa5429307b5073a733eb013462b1d"
+          },
+          {
+            "ns": 63667,
+            "action": 2,
+            "input": "dcbe2197b7f8d51385f4dacabd8dba4b137cba464cee1e20b738583deef03779"
+          },
+          {
+            "ns": 64084,
+            "action": 0,
+            "input": "2f1bf7d52a6eae51b60e8a42e2ff5a3e497556fd70158950de26cb8b33b9d74b"
+          },
+          {
+            "ns": 63917,
+            "action": 0,
+            "input": "ad4f17e46e677ff3b93d4da173ec93040f55c3df5d345ab714778fb2b6a4c692"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5120,
+          "correct": 2117,
+          "path": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": false
+        }
+      },
+      {
+        "steps": [
+          {
+            "ns": 69625,
+            "action": 0,
+            "input": "65259b34ac3271a0df9f775855b7b2529d435cca9701d077ccf3a44e4fc30d2b"
+          },
+          {
+            "ns": 64125,
+            "action": 2,
+            "input": "c6e87b58c925f3d974f9aca9a7d425fa99b7431e825c083c6ed30120a32af8e5"
+          },
+          {
+            "ns": 64500,
+            "action": 6,
+            "input": "c55e0decc18fe9410dba87d1679751c8de36b9664cd0c1036bb3ce3d314de928"
+          },
+          {
+            "ns": 63125,
+            "action": 0,
+            "input": "a6807247d5323070a1dd7daddfc987e6cfee4fa53e15077d1e3485cafc83c0e1"
+          },
+          {
+            "ns": 64709,
+            "action": 0,
+            "input": "5eac52bd0f66dab0fc6625b800ba640fc660572194dce498f0d94c754545ccdb"
+          },
+          {
+            "ns": 63459,
+            "action": 2,
+            "input": "d42f15252b265845b8c2cc0c62252183d6b17dea58aa1f2358684137d2399572"
+          },
+          {
+            "ns": 63834,
+            "action": 0,
+            "input": "12eb7303bcb9d37e887c33f986ec2c5eab67674878a44abf69f24a16e3a057f6"
+          },
+          {
+            "ns": 64667,
+            "action": 0,
+            "input": "b1140fd50f04e9289559cd58d23249951c1cbc08df047add9bce9126496156f0"
+          }
+        ],
+        "terminal": {
+          "updates": 5120,
+          "retained": 5056,
+          "correct": 2087,
+          "path": [
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          "inspected": [
+            1,
+            4
+          ],
+          "interventions": [
+            1
+          ],
+          "refused": 0,
+          "early_stop": false,
+          "saved": 0,
+          "intervened": true
+        }
+      }
+    ]
+  }
+}

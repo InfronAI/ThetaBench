@@ -1,0 +1,14 @@
+{
+  "repo": "datasets/uoft-cs/cifar100",
+  "revision": "aadb3af77e9048adbea6b47c21a81e47dd092ae5",
+  "files": {
+    "cifar100/test-00000-of-00001.parquet": {
+      "bytes": 23772751,
+      "sha256": "98776c529bb146a9c791229df74a5cf076be9b43d82dbbd334b6a7788d73dc68"
+    },
+    "cifar100/train-00000-of-00001.parquet": {
+      "bytes": 118518617,
+      "sha256": "694865d6b990e234804f01268586c41e88bcbbb75e20858432c05ad4081aca23"
+    }
+  }
+}

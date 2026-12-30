@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ThetaBench · Reference leaderboard</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#112a43;font:16px/1.55 system-ui,sans-serif}
+main{max-width:940px;margin:auto;padding:32px 18px}header{background:#112a43;color:white;padding:30px;border-radius:20px}
+h1{font-size:clamp(26px,5vw,43px);line-height:1.15;letter-spacing:-1px;margin:15px 0}
+header p{max-width:690px;color:#d7e4ff}a{color:#91edda}small{letter-spacing:2px;font-weight:700}
+section{background:white;border-radius:18px;padding:21px 26px;margin:18px 0;border:1px solid #dbe3ef}
+h2{margin:0}section p{margin:.3em 0 1em;color:#506980}div{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:right;border-top:1px solid #dfe7ef;padding:10px 6px;white-space:nowrap}th:first-child{text-align:left}
+thead th{font-weight:500;color:#506980;font-size:14px}.ok{color:#007665}.over{color:#a74422}
+footer a{color:#2653b4}img{width:100%;margin-top:16px}@media(max-width:600px){main{padding:14px 8px}section,header{padding:16px}td,th{font-size:14px}}
+</style>
+<main><header><small>THETABENCH · 1.0</small><h1>Reference leaderboard</h1>
+<p>How often does a controller improve accuracy while leaving healthy training alone? The limit is 10% of healthy runs changed or stopped. Compare policies within each table.</p>
+<a href="https://github.com/InfronAI/ThetaBench">Source and evidence</a> · <a href="https://github.com/InfronAI/ThetaBench/blob/main/docs/evaluation.md">Verify a policy</a></header>
+<img src="principle.svg" alt="Matched clean and disturbed runs are scored after decisions are locked.">
+<section><h2>Formal study</h2><p>Test accuracy on 24 model initializations across five scenarios each. Every policy seed must meet the limit.</p>
+<div><table><thead><tr><th>Policy</th><th>Accuracy</th><th>Healthy interventions</th><th>Constraint</th></tr></thead>
+<tbody><tr><th scope="row">Loss-triggered undo</th><td>51.301%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Fixed inspections and undo</th><td>51.201%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Gated PPO</th><td>51.191%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Ridge</th><td>50.503%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Always continue</th><td>48.398%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Dual PPO</th><td>54.351%</td><td>100.00%</td><td class="over">Over limit</td></tr><tr><th scope="row">PPO</th><td>54.067%</td><td>100.00%</td><td class="over">Over limit</td></tr><tr><th scope="row">DQN</th><td>53.333%</td><td>79.17%</td><td class="over">Over limit</td></tr></tbody></table></div></section>
+<section><h2>Public practice</h2><p>Validation accuracy on six pairs of public MLP runs.</p>
+<div><table><thead><tr><th>Policy</th><th>Accuracy</th><th>Healthy interventions</th><th>Constraint</th></tr></thead>
+<tbody><tr><th scope="row">Fixed inspections and undo</th><td>49.012%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Always continue</th><td>46.256%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">DQN</th><td>50.838%</td><td>100.00%</td><td class="over">Over limit</td></tr><tr><th scope="row">Immediate stop</th><td>46.562%</td><td>100.00%</td><td class="over">Over limit</td></tr></tbody></table></div></section>
+<section><h2>Mock round · Cedar</h2><p>Validation accuracy on a separate private set of 16 runs.</p>
+<div><table><thead><tr><th>Policy</th><th>Accuracy</th><th>Healthy interventions</th><th>Constraint</th></tr></thead>
+<tbody><tr><th scope="row">Fixed inspections and undo</th><td>49.309%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Always continue</th><td>43.666%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">DQN</th><td>50.726%</td><td>100.00%</td><td class="over">Over limit</td></tr><tr><th scope="row">Immediate stop</th><td>48.089%</td><td>100.00%</td><td class="over">Over limit</td></tr></tbody></table></div></section>
+<section><h2>Mock round · Maple</h2><p>Validation accuracy on a separate private set of 16 runs.</p>
+<div><table><thead><tr><th>Policy</th><th>Accuracy</th><th>Healthy interventions</th><th>Constraint</th></tr></thead>
+<tbody><tr><th scope="row">Fixed inspections and undo</th><td>48.851%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">Always continue</th><td>43.030%</td><td>0.00%</td><td class="ok">Eligible</td></tr><tr><th scope="row">DQN</th><td>50.301%</td><td>100.00%</td><td class="over">Over limit</td></tr><tr><th scope="row">Immediate stop</th><td>47.918%</td><td>100.00%</td><td class="over">Over limit</td></tr></tbody></table></div></section>
+<footer>Archived reference policies only. Public submissions are closed. <a href="https://github.com/InfronAI/ThetaGym">Train a policy with ThetaGym</a></footer>
+</main></html>

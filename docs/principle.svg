@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="374" viewBox="0 0 1080 374" role="img" aria-labelledby="title description">
+<title id="title">ThetaBench   /   Compare matched training runs</title><desc id="description">One initial model gives rise to matched training scenarios. A policy decides when to intervene. The evaluator scores accuracy and checks the clean runs.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#506980"/></marker></defs>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="1080" height="374" rx="22" fill="#F4F7FC" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1080" height="66" rx="22" fill="#112A43" stroke="none" stroke-width="2"/>
+<rect x="0" y="30" width="1080" height="36" rx="0" fill="#112A43" stroke="none" stroke-width="2"/>
+<text x="32" y="42" font-size="26" font-weight="700" text-anchor="start" fill="#FFFFFF">ThetaBench   /   Compare matched training runs</text>
+<text x="1045" y="41" font-size="19" font-weight="500" text-anchor="end" fill="#B9DBFF">24 models  ×  5 scenarios</text>
+<rect x="26" y="105" width="181" height="182" rx="16" fill="#FFFFFF" stroke="#D7E1F0" stroke-width="2"/>
+<path d="M68 147L116 138" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 147L116 163" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 147L116 188" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 147L116 213" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 176L116 138" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 176L116 163" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 176L116 188" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 176L116 213" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 205L116 138" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 205L116 163" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 205L116 188" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M68 205L116 213" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 138L165 155" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 138L165 195" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 163L165 155" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 163L165 195" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 188L165 155" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 188L165 195" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 213L165 155" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<path d="M116 213L165 195" fill="none" stroke="#B6C7E4" stroke-width="1.6"  />
+<circle cx="68" cy="147" r="7.5" fill="#2653B4" stroke="none" stroke-width="2"/>
+<circle cx="68" cy="176" r="7.5" fill="#2653B4" stroke="none" stroke-width="2"/>
+<circle cx="68" cy="205" r="7.5" fill="#2653B4" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="138" r="7.5" fill="#5B46B4" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="163" r="7.5" fill="#5B46B4" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="188" r="7.5" fill="#5B46B4" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="213" r="7.5" fill="#5B46B4" stroke="none" stroke-width="2"/>
+<circle cx="165" cy="155" r="7.5" fill="#007665" stroke="none" stroke-width="2"/>
+<circle cx="165" cy="195" r="7.5" fill="#007665" stroke="none" stroke-width="2"/>
+<text x="116" y="253" font-size="21" font-weight="700" text-anchor="middle" fill="#112A43">Same start</text>
+<path d="M207 196 H229 V143 H251" fill="none" stroke="#506980" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M496 143 H542" fill="none" stroke="#506980" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M207 196 H229 V249 H251" fill="none" stroke="#506980" stroke-width="2.5" marker-end="url(#arrow)" />
+<path d="M496 249 H542" fill="none" stroke="#506980" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="258" y="96" width="238" height="94" rx="12" fill="#DEF4EE" stroke="none" stroke-width="2"/>
+<rect x="258" y="202" width="238" height="94" rx="12" fill="#FBE8DC" stroke="none" stroke-width="2"/>
+<text x="274" y="125" font-size="20" font-weight="700" text-anchor="start" fill="#007665">Healthy</text>
+<text x="274" y="168" font-size="17" font-weight="500" text-anchor="start" fill="#007665">1 run</text>
+<text x="274" y="231" font-size="20" font-weight="700" text-anchor="start" fill="#AF4727">Disturbed</text>
+<text x="274" y="274" font-size="17" font-weight="500" text-anchor="start" fill="#AF4727">4 runs</text>
+<path d="M355 172 v-44 M355 172 h124" fill="none" stroke="#CDDAE5" stroke-width="2"  /><path d="M355 132 L367 135 L379 143 L391 140 L403 151 L415 149 L427 157 L439 158 L451 163 L463 165 L475 167" fill="none" stroke="#007665" stroke-width="3"  /><circle cx="475" cy="167" r="4" fill="#007665" stroke="none" stroke-width="2"/>
+<path d="M355 278 v-44 M355 278 h124" fill="none" stroke="#CDDAE5" stroke-width="2"  /><path d="M355 238 L367 241 L379 249 L391 246 L403 257 L415 255 L427 263 L439 238 L451 250 L463 246 L475 251" fill="none" stroke="#AF4727" stroke-width="3"  /><circle cx="475" cy="251" r="4" fill="#AF4727" stroke="none" stroke-width="2"/>
+<rect x="551" y="96" width="209" height="200" rx="12" fill="#E3EBFF" stroke="none" stroke-width="2"/>
+<text x="655" y="132" font-size="22" font-weight="700" text-anchor="middle" fill="#2653B4">Same policy</text>
+<rect x="590" y="154" width="10" height="10" rx="2" fill="#B9CCF6" stroke="none" stroke-width="2"/><rect x="602" y="154" width="10" height="10" rx="2" fill="#234FAD" stroke="none" stroke-width="2"/><rect x="614" y="154" width="10" height="10" rx="2" fill="#5379D2" stroke="none" stroke-width="2"/><rect x="626" y="154" width="10" height="10" rx="2" fill="#83A5F5" stroke="none" stroke-width="2"/><rect x="590" y="166" width="10" height="10" rx="2" fill="#234FAD" stroke="none" stroke-width="2"/><rect x="602" y="166" width="10" height="10" rx="2" fill="#B9CCF6" stroke="none" stroke-width="2"/><rect x="614" y="166" width="10" height="10" rx="2" fill="#83A5F5" stroke="none" stroke-width="2"/><rect x="626" y="166" width="10" height="10" rx="2" fill="#5379D2" stroke="none" stroke-width="2"/><rect x="590" y="178" width="10" height="10" rx="2" fill="#5379D2" stroke="none" stroke-width="2"/><rect x="602" y="178" width="10" height="10" rx="2" fill="#83A5F5" stroke="none" stroke-width="2"/><rect x="614" y="178" width="10" height="10" rx="2" fill="#B9CCF6" stroke="none" stroke-width="2"/><rect x="626" y="178" width="10" height="10" rx="2" fill="#234FAD" stroke="none" stroke-width="2"/><rect x="590" y="190" width="10" height="10" rx="2" fill="#83A5F5" stroke="none" stroke-width="2"/><rect x="602" y="190" width="10" height="10" rx="2" fill="#5379D2" stroke="none" stroke-width="2"/><rect x="614" y="190" width="10" height="10" rx="2" fill="#234FAD" stroke="none" stroke-width="2"/><rect x="626" y="190" width="10" height="10" rx="2" fill="#B9CCF6" stroke="none" stroke-width="2"/>
+<path d="M646 177h22" fill="none" stroke="#506980" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="679" y="154" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="691" y="154" width="10" height="10" rx="2" fill="#FF9D65" stroke="none" stroke-width="2"/><rect x="703" y="154" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="715" y="154" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="679" y="166" width="10" height="10" rx="2" fill="#FF9D65" stroke="none" stroke-width="2"/><rect x="691" y="166" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="703" y="166" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="715" y="166" width="10" height="10" rx="2" fill="#006B5F" stroke="none" stroke-width="2"/><rect x="679" y="178" width="10" height="10" rx="2" fill="#006B5F" stroke="none" stroke-width="2"/><rect x="691" y="178" width="10" height="10" rx="2" fill="#2C9F90" stroke="none" stroke-width="2"/><rect x="703" y="178" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="715" y="178" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="679" y="190" width="10" height="10" rx="2" fill="#2C9F90" stroke="none" stroke-width="2"/><rect x="691" y="190" width="10" height="10" rx="2" fill="#006B5F" stroke="none" stroke-width="2"/><rect x="703" y="190" width="10" height="10" rx="2" fill="#92D4C9" stroke="none" stroke-width="2"/><rect x="715" y="190" width="10" height="10" rx="2" fill="#006B5F" stroke="none" stroke-width="2"/>
+<text x="655" y="243" font-size="19" font-weight="500" text-anchor="middle" fill="#112A43">Inspect weights</text>
+<text x="655" y="268" font-size="19" font-weight="500" text-anchor="middle" fill="#112A43">Keep or intervene</text>
+<path d="M761 196H807" fill="none" stroke="#506980" stroke-width="2.5" marker-end="url(#arrow)" />
+<rect x="815" y="96" width="238" height="200" rx="16" fill="#FFFFFF" stroke="#D7E1F0" stroke-width="2"/>
+<text x="934" y="133" font-size="22" font-weight="700" text-anchor="middle" fill="#112A43">Lock decisions</text>
+<path d="M839 154h190" fill="none" stroke="#D7E1F0" stroke-width="2"  />
+<text x="934" y="190" font-size="20" font-weight="700" text-anchor="middle" fill="#2653B4">Test accuracy</text>
+<text x="934" y="219" font-size="22" font-weight="500" text-anchor="middle" fill="#506980">+</text>
+<text x="934" y="248" font-size="19" font-weight="700" text-anchor="middle" fill="#007665">Interventions on</text>
+<text x="934" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#007665">healthy runs</text>
+<text x="540" y="343" font-size="21" font-weight="500" text-anchor="middle" fill="#506980">Compare each policy with uninterrupted training on the same models.</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+schema_version = "1.4"
+artifacts = [{source = "/app/answer.json", destination = "answer.json"}]
+
+[task]
+name = "InfronAI/thetabench-control"
+version = "1.0.0"
+description = "Recover training without disturbing healthy runs"
+keywords = ["machine-learning", "evaluation"]
+
+[metadata]
+difficulty = "medium"
+category = "data-science"
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 300.0
+os = "linux"

@@ -1,0 +1,362 @@
+[
+  {
+    "model": "m18",
+    "policy": "undo",
+    "accuracy": 57.402
+  },
+  {
+    "model": "m01",
+    "policy": "gated",
+    "accuracy": 57.596000000000004
+  },
+  {
+    "model": "m03",
+    "policy": "keep",
+    "accuracy": 44.338
+  },
+  {
+    "model": "m12",
+    "policy": "keep",
+    "accuracy": 46.718
+  },
+  {
+    "model": "m00",
+    "policy": "undo",
+    "accuracy": 45.546
+  },
+  {
+    "model": "m11",
+    "policy": "undo",
+    "accuracy": 43.016
+  },
+  {
+    "model": "m05",
+    "policy": "gated",
+    "accuracy": 57.959
+  },
+  {
+    "model": "m18",
+    "policy": "gated",
+    "accuracy": 57.596000000000004
+  },
+  {
+    "model": "m19",
+    "policy": "gated",
+    "accuracy": 47.221000000000004
+  },
+  {
+    "model": "m15",
+    "policy": "undo",
+    "accuracy": 45.428000000000004
+  },
+  {
+    "model": "m13",
+    "policy": "gated",
+    "accuracy": 58.64
+  },
+  {
+    "model": "m17",
+    "policy": "undo",
+    "accuracy": 56.080000000000005
+  },
+  {
+    "model": "m14",
+    "policy": "keep",
+    "accuracy": 55.312
+  },
+  {
+    "model": "m02",
+    "policy": "keep",
+    "accuracy": 48.092
+  },
+  {
+    "model": "m17",
+    "policy": "gated",
+    "accuracy": 56.15400000000001
+  },
+  {
+    "model": "m22",
+    "policy": "keep",
+    "accuracy": 48.338
+  },
+  {
+    "model": "m20",
+    "policy": "keep",
+    "accuracy": 42.29
+  },
+  {
+    "model": "m07",
+    "policy": "undo",
+    "accuracy": 49.99399999999999
+  },
+  {
+    "model": "m09",
+    "policy": "gated",
+    "accuracy": 59.010999999999996
+  },
+  {
+    "model": "m04",
+    "policy": "undo",
+    "accuracy": 47.93599999999999
+  },
+  {
+    "model": "m10",
+    "policy": "gated",
+    "accuracy": 56.148
+  },
+  {
+    "model": "m06",
+    "policy": "undo",
+    "accuracy": 47.726
+  },
+  {
+    "model": "m02",
+    "policy": "gated",
+    "accuracy": 56.336
+  },
+  {
+    "model": "m00",
+    "policy": "gated",
+    "accuracy": 45.315999999999995
+  },
+  {
+    "model": "m23",
+    "policy": "gated",
+    "accuracy": 43.985
+  },
+  {
+    "model": "m16",
+    "policy": "undo",
+    "accuracy": 47.21
+  },
+  {
+    "model": "m17",
+    "policy": "keep",
+    "accuracy": 56.620000000000005
+  },
+  {
+    "model": "m12",
+    "policy": "undo",
+    "accuracy": 46.95399999999999
+  },
+  {
+    "model": "m23",
+    "policy": "undo",
+    "accuracy": 44.025999999999996
+  },
+  {
+    "model": "m11",
+    "policy": "keep",
+    "accuracy": 36.80200000000001
+  },
+  {
+    "model": "m21",
+    "policy": "gated",
+    "accuracy": 57.412
+  },
+  {
+    "model": "m01",
+    "policy": "keep",
+    "accuracy": 55.86
+  },
+  {
+    "model": "m05",
+    "policy": "undo",
+    "accuracy": 58.254000000000005
+  },
+  {
+    "model": "m20",
+    "policy": "undo",
+    "accuracy": 42.572
+  },
+  {
+    "model": "m20",
+    "policy": "gated",
+    "accuracy": 42.495
+  },
+  {
+    "model": "m10",
+    "policy": "undo",
+    "accuracy": 56.34000000000001
+  },
+  {
+    "model": "m13",
+    "policy": "keep",
+    "accuracy": 55.23
+  },
+  {
+    "model": "m18",
+    "policy": "keep",
+    "accuracy": 56.215999999999994
+  },
+  {
+    "model": "m22",
+    "policy": "gated",
+    "accuracy": 54.839999999999996
+  },
+  {
+    "model": "m08",
+    "policy": "keep",
+    "accuracy": 41.838
+  },
+  {
+    "model": "m06",
+    "policy": "gated",
+    "accuracy": 47.839999999999996
+  },
+  {
+    "model": "m16",
+    "policy": "keep",
+    "accuracy": 45.618
+  },
+  {
+    "model": "m09",
+    "policy": "keep",
+    "accuracy": 59.238
+  },
+  {
+    "model": "m21",
+    "policy": "undo",
+    "accuracy": 57.636
+  },
+  {
+    "model": "m19",
+    "policy": "keep",
+    "accuracy": 46.968
+  },
+  {
+    "model": "m19",
+    "policy": "undo",
+    "accuracy": 46.482000000000006
+  },
+  {
+    "model": "m04",
+    "policy": "gated",
+    "accuracy": 47.571999999999996
+  },
+  {
+    "model": "m01",
+    "policy": "undo",
+    "accuracy": 57.754
+  },
+  {
+    "model": "m09",
+    "policy": "undo",
+    "accuracy": 60.138
+  },
+  {
+    "model": "m05",
+    "policy": "keep",
+    "accuracy": 54.28800000000001
+  },
+  {
+    "model": "m07",
+    "policy": "gated",
+    "accuracy": 49.702
+  },
+  {
+    "model": "m03",
+    "policy": "gated",
+    "accuracy": 47.76499999999999
+  },
+  {
+    "model": "m00",
+    "policy": "keep",
+    "accuracy": 41.94799999999999
+  },
+  {
+    "model": "m16",
+    "policy": "gated",
+    "accuracy": 46.861999999999995
+  },
+  {
+    "model": "m22",
+    "policy": "undo",
+    "accuracy": 56.152
+  },
+  {
+    "model": "m14",
+    "policy": "undo",
+    "accuracy": 54.431999999999995
+  },
+  {
+    "model": "m23",
+    "policy": "keep",
+    "accuracy": 40.952000000000005
+  },
+  {
+    "model": "m02",
+    "policy": "undo",
+    "accuracy": 56.534000000000006
+  },
+  {
+    "model": "m15",
+    "policy": "gated",
+    "accuracy": 46.474000000000004
+  },
+  {
+    "model": "m15",
+    "policy": "keep",
+    "accuracy": 42.18
+  },
+  {
+    "model": "m10",
+    "policy": "keep",
+    "accuracy": 55.712
+  },
+  {
+    "model": "m07",
+    "policy": "keep",
+    "accuracy": 41.396
+  },
+  {
+    "model": "m06",
+    "policy": "keep",
+    "accuracy": 45.684000000000005
+  },
+  {
+    "model": "m12",
+    "policy": "gated",
+    "accuracy": 47.727000000000004
+  },
+  {
+    "model": "m08",
+    "policy": "undo",
+    "accuracy": 45.41
+  },
+  {
+    "model": "m14",
+    "policy": "gated",
+    "accuracy": 55.579
+  },
+  {
+    "model": "m04",
+    "policy": "keep",
+    "accuracy": 46.565999999999995
+  },
+  {
+    "model": "m08",
+    "policy": "gated",
+    "accuracy": 45.227999999999994
+  },
+  {
+    "model": "m03",
+    "policy": "undo",
+    "accuracy": 47.188
+  },
+  {
+    "model": "m11",
+    "policy": "gated",
+    "accuracy": 43.124
+  },
+  {
+    "model": "m13",
+    "policy": "undo",
+    "accuracy": 58.622
+  },
+  {
+    "model": "m21",
+    "policy": "keep",
+    "accuracy": 53.355999999999995
+  }
+]

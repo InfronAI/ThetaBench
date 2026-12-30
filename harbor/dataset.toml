@@ -1,0 +1,19 @@
+[dataset]
+name = "InfronAI/thetabench"
+version = "1.0.0"
+description = "Design a safe training controller, audit decisions and compare paired outcomes on public ThetaBench runs."
+authors = []
+keywords = [ "ml", "agents", "training-control", "evaluation",]
+
+[[tasks]]
+name = "InfronAI/thetabench-audit"
+digest = "sha256:e3475cbe9d4ec34cb9c17681e0030c3c8c1bf326e271463079177979d44dbbc3"
+
+[[tasks]]
+name = "InfronAI/thetabench-control"
+digest = "sha256:54b8c15b65f69c0a7d7f669ae2ac3266604ad643ef9ce0b67af7c9602a34bd5b"
+
+[[tasks]]
+name = "InfronAI/thetabench-paired"
+digest = "sha256:77d5fa8d10fcb2797c330e34671de1142973e6efbfc84e2f617a4d4a11fc2dc0"
+
