@@ -4,7 +4,7 @@
 
 [Try a run](https://infronai.github.io/ThetaBench/explore.html) · [See the scores](https://infronai.github.io/ThetaBench/) · [Hugging Face dataset](https://huggingface.co/datasets/InfronAI/ThetaBench)
 
-![Each model starts one healthy run and six disturbed runs. The same policy acts on all seven before the evaluator scores accuracy and counts interventions on healthy runs.](docs/principle.svg)
+[![Each model starts one healthy run and six disturbed runs. The same policy acts on all seven before the evaluator scores accuracy and counts interventions on healthy runs.](https://cdn.jsdelivr.net/gh/InfronAI/ThetaBench@v1.1.0/docs/principle.svg)](docs/principle.svg)
 
 ## What the agent does
 

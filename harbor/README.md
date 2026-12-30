@@ -2,7 +2,7 @@
 
 **Can an agent fix a training failure without disrupting a healthy run?** These three offline tasks use records from real CIFAR-10 training runs. A fault can affect the optimizer before it changes the loss. By comparing runs from the same starting weights, you can see whether an intervention helped.
 
-![The same policy handles healthy and disturbed runs. The study measures test accuracy and counts unnecessary interventions after all decisions are locked.](../docs/principle.svg)
+[![The same policy handles healthy and disturbed runs. The study measures test accuracy and counts unnecessary interventions after all decisions are locked.](https://cdn.jsdelivr.net/gh/InfronAI/ThetaBench@v1.1.0/docs/principle.svg)](../docs/principle.svg)
 
 ## The tasks
 
