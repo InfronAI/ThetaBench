@@ -1,0 +1,27 @@
+[
+  {
+    "name": "thetabench",
+    "version": "1.1.0",
+    "description": "Three offline tasks on training control, rollback auditing and paired policy evaluation.",
+    "tasks": [
+      {
+        "name": "thetabench-audit",
+        "git_url": "https://github.com/InfronAI/ThetaBench.git",
+        "git_commit_id": "f19fbad149871403d6930a372343d6c09ac1d708",
+        "path": "harbor/thetabench-audit"
+      },
+      {
+        "name": "thetabench-control",
+        "git_url": "https://github.com/InfronAI/ThetaBench.git",
+        "git_commit_id": "f19fbad149871403d6930a372343d6c09ac1d708",
+        "path": "harbor/thetabench-control"
+      },
+      {
+        "name": "thetabench-paired",
+        "git_url": "https://github.com/InfronAI/ThetaBench.git",
+        "git_commit_id": "f19fbad149871403d6930a372343d6c09ac1d708",
+        "path": "harbor/thetabench-paired"
+      }
+    ]
+  }
+]

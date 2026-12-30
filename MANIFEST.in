@@ -1,4 +1,4 @@
-include requirements-*.txt run_bench_v11.sh
+include registry.json requirements-*.txt run_bench_v11.sh
 recursive-include docs *.md *.svg *.html *.py
 recursive-include harbor *.toml *.md *.json *.sh *.py Dockerfile
 include thetabench/v11/tests/report.cjs
