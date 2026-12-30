@@ -13,7 +13,11 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r requirements-replay.txt
       - run: python -m pip check
-      - run: sha256sum -c runtime.sha256
+      - run: sha256sum -c thetabench/runtime.sha256
+      - run: bash run_bench_v11.sh --offline
+      - run: python -m pip wheel --no-deps --wheel-dir dist .
+      - run: python -m pip install --no-deps dist/*.whl
+      - run: cd /tmp && thetabench
       - run: python review_theta.py
       - run: python -m thetabench.v10
       - run: |

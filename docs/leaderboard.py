@@ -14,6 +14,9 @@ def read(version, name):
 
 
 names = {
+    "active_forest": "Active forest", "fixed_forest": "Fixed forest",
+    "weight_undo": "Weight-based undo", "free_probe": "Free probe and undo",
+    "telemetry_undo": "Full inspection and undo",
     "keep": "Always continue",
     "probe": "Loss-triggered undo",
     "undo": "Fixed inspections and undo",
@@ -52,19 +55,19 @@ def section(title, note, data, formal=False):
 
 section(
     "Formal study",
-    "Test accuracy on 24 model initializations across five scenarios each. Every policy seed must meet the limit.",
-    read("v8", "leaderboard")["groups"],
+    "Test accuracy on 24 model initializations across seven scenarios each. Every policy seed must meet the limit.",
+    read("v11", "leaderboard")["groups"],
     True,
 )
 section(
     "Public practice",
     "Validation accuracy on six pairs of public MLP runs.",
-    read("v10", "practice"),
+    read("v11", "practice"),
 )
-for trial in read("v10", "trial")["rounds"]:
+for trial in read("v11", "trial")["rounds"]:
     section(
         "Mock round · " + trial["rules"]["season"].title(),
-        "Validation accuracy on a separate private set of 16 runs.",
+        "Validation accuracy on a separate private set of 20 CIFAR-10 and CIFAR-100 runs.",
         {name: obj["result"]["metrics"] for name, obj in trial["entries"].items()},
     )
 page = (
@@ -82,9 +85,9 @@ td,th{text-align:right;border-top:1px solid #dfe7ef;padding:10px 6px;white-space
 thead th{font-weight:500;color:#506980;font-size:14px}.ok{color:#007665}.over{color:#a74422}
 footer a{color:#2653b4}img{width:100%;margin-top:16px}@media(max-width:600px){main{padding:14px 8px}section,header{padding:16px}td,th{font-size:14px}}
 </style>
-<main><header><small>THETABENCH · 1.0</small><h1>Reference leaderboard</h1>
+<main><header><small>THETABENCH · 1.1</small><h1>Reference leaderboard</h1>
 <p>How often does a controller improve accuracy while leaving healthy training alone? The limit is 10% of healthy runs changed or stopped. Compare policies within each table.</p>
-<a href="https://github.com/InfronAI/ThetaBench">Source and evidence</a> · <a href="https://github.com/InfronAI/ThetaBench/blob/main/docs/evaluation.md">Verify a policy</a></header>
+<a href="explore.html">Try a training run</a> · <a href="https://github.com/InfronAI/ThetaBench">Source and evidence</a> · <a href="https://github.com/InfronAI/ThetaBench/blob/main/docs/evaluation.md">Verify a policy</a></header>
 <img src="principle.svg" alt="Matched clean and disturbed runs are scored after decisions are locked.">
 """
     + "\n".join(tables)

@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DATA = Path(os.environ.get("THETA_DATA", ROOT / "data")).resolve()
-SOURCES = json.loads((ROOT / "sources.json").read_text())
+SOURCES = json.loads((ROOT / "thetabench/sources.json").read_text())
 
 
 def verify(path, spec):

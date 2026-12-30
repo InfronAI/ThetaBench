@@ -1,0 +1,114 @@
+{
+  "keep": {
+    "episodes": 12,
+    "accuracy": 34.98720102391809,
+    "dataset_accuracy": {
+      "cifar10": 34.98720102391809
+    },
+    "healthy_pct": 0.0,
+    "eligible": true,
+    "queries": 0.0,
+    "interventions": 0.0,
+    "stops": 0,
+    "refused": 0,
+    "updates": 2560.0,
+    "retained": 2560.0,
+    "peak_fuel": 36
+  },
+  "free_probe": {
+    "episodes": 12,
+    "accuracy": 36.56507479401648,
+    "dataset_accuracy": {
+      "cifar10": 36.56507479401648
+    },
+    "healthy_pct": 0.0,
+    "eligible": true,
+    "queries": 0.0,
+    "interventions": 0.75,
+    "stops": 0,
+    "refused": 0,
+    "updates": 2560.0,
+    "retained": 2548.0,
+    "peak_fuel": 16955
+  },
+  "weight_undo": {
+    "episodes": 12,
+    "accuracy": 36.56507479401648,
+    "dataset_accuracy": {
+      "cifar10": 36.56507479401648
+    },
+    "healthy_pct": 0.0,
+    "eligible": true,
+    "queries": 1.9166666666666667,
+    "interventions": 0.75,
+    "stops": 0,
+    "refused": 0,
+    "updates": 2560.0,
+    "retained": 2548.0,
+    "peak_fuel": 17313
+  },
+  "fixed_forest": {
+    "episodes": 12,
+    "accuracy": 42.33461323094153,
+    "dataset_accuracy": {
+      "cifar10": 42.33461323094153
+    },
+    "healthy_pct": 0.0,
+    "eligible": true,
+    "queries": 1.8333333333333333,
+    "interventions": 0.9166666666666666,
+    "stops": 0,
+    "refused": 0,
+    "updates": 2560.0,
+    "retained": 2558.6666666666665,
+    "peak_fuel": 187562
+  },
+  "active_forest": {
+    "episodes": 12,
+    "accuracy": 38.36293096552276,
+    "dataset_accuracy": {
+      "cifar10": 38.36293096552276
+    },
+    "healthy_pct": 0.0,
+    "eligible": true,
+    "queries": 2.0,
+    "interventions": 0.75,
+    "stops": 0,
+    "refused": 0,
+    "updates": 2560.0,
+    "retained": 2558.6666666666665,
+    "peak_fuel": 256808
+  },
+  "dqn": {
+    "episodes": 12,
+    "accuracy": 45.856331493480525,
+    "dataset_accuracy": {
+      "cifar10": 45.856331493480525
+    },
+    "healthy_pct": 100.0,
+    "eligible": false,
+    "queries": 0.6666666666666666,
+    "interventions": 1.9166666666666667,
+    "stops": 0,
+    "refused": 3,
+    "updates": 2560.0,
+    "retained": 2556.0,
+    "peak_fuel": 83358
+  },
+  "stop": {
+    "episodes": 12,
+    "accuracy": 47.33821294296456,
+    "dataset_accuracy": {
+      "cifar10": 47.33821294296456
+    },
+    "healthy_pct": 100.0,
+    "eligible": false,
+    "queries": 0.0,
+    "interventions": 0.0,
+    "stops": 12,
+    "refused": 0,
+    "updates": 2208.0,
+    "retained": 2208.0,
+    "peak_fuel": 6
+  }
+}

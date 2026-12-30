@@ -3,7 +3,7 @@ artifacts = [{source = "/app/answer.json", destination = "answer.json"}]
 
 [task]
 name = "InfronAI/thetabench-audit"
-version = "1.0.0"
+version = "1.1.0"
 description = "Reconstruct paid inspections and rollback costs"
 keywords = ["machine-learning", "evaluation"]
 

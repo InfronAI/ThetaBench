@@ -8,7 +8,7 @@ import json
 def audit(actions):
     paid = denied = changes = stage = lost = 0
     seen = False
-    executed = 5120
+    executed = 2560
     for a in actions:
         if stage == 6 or changes == 2:
             break
@@ -20,11 +20,11 @@ def audit(actions):
         stage += 1
         seen = False
         if a == 7:
-            executed = 4704 + 64 * stage
+            executed = 2144 + 64 * stage
             break
         changes += a in (1,3,4,5,6)
         lost += {1:16,6:64}.get(a,0)
-    return [paid, denied, executed, executed-lost, 5120-executed]
+    return [paid, denied, executed, executed-lost, 2560-executed]
 
 rows = json.loads(Path("actions.json").read_bytes())
 Path("answer.json").write_text(json.dumps({k:audit(v) for k,v in rows.items()}))

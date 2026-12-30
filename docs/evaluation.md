@@ -1,62 +1,43 @@
-# Running an evaluation
+# Evaluate a Diagnose 1.1 policy
 
-Use a fresh Python 3.12 environment from the repository root. Replay works offline after installing the dependencies.
+Use Python 3.12 on Linux or macOS in a fresh virtual environment. Run these commands from the checkout.
 
 ```bash
 python -m pip install -r requirements-replay.txt
-python review_theta.py
-python -m thetabench.v10
-python -m thetabench.v10.runner thetabench/v10/examples/fixed.wasm
+python review_theta_v11.py
+python -m thetabench.v11
+python -m thetabench.v11.runner thetabench/v11/examples/fixed_forest.wasm
 ```
 
-The reference policy scores 49.012% validation accuracy and changes zero of six healthy runs. The runner uses all 12 development episodes. Test a new binary by replacing the last path. Only run trusted policies directly on your host.
+The reference module scores 42.335% validation accuracy on 12 development cases, with no interventions on healthy cases. Run `bash run_bench_v11.sh --offline` with Node.js available to check the full release, including all dashboard paths.
 
 ## Implement a policy
 
-Export WebAssembly memory and a function `choose(stage: i32, width: i32) -> i32`. There are no host imports. The judge writes 36 little-endian float32 values at address zero. The first argument is the zero-based stage. Inspect [the reference source](../thetabench/v10/examples/fixed.wat) for a complete example.
+Export WebAssembly memory and `choose(stage: i32, width: i32) -> i32`. The judge writes 40 little-endian float32 values at address zero. See the [observation guide](https://github.com/InfronAI/ThetaGym/blob/main/docs/environment.md) and [sample](../thetabench/v11/examples/keep.wat). The actions in order from zero are keep, undo, inspect, lower learning rate, reset optimizer, clip, restore and stop. Module and memory limits are 192 KiB each. The host allows 500,000 fuel per episode and no imports. Use only trusted policies directly on your host.
 
-| Action | Effect |
-| --- | --- |
-| 0 | Keep the current update |
-| 1 | Undo the last 16 updates |
-| 2 | Spend an inspection and decide again at this stage |
-| 3 | Halve the learning rate |
-| 4 | Reset the optimizer |
-| 5 | Enable gradient clipping |
-| 6 | Restore the start of this 64-update stage |
-| 7 | Stop training now |
-
-A denied inspection advances the stage as keep. After two changes, the remaining updates run automatically. Stopping counts as an intervention on a healthy run. An episode has at most eight calls, 500,000 fuel units and 192 KiB of linear memory. See the [observation guide](https://github.com/InfronAI/ThetaGym/blob/main/docs/environment.md).
-
-## What each check establishes
-
-- `review_theta.py` independently reads trees, checks recorded observations and actions, and recomputes the main uncertainty interval. It also checks policy digests and round summaries.
-- `python -m thetabench.v10` checks the registered source files, model inputs, seed statistics and update accounting. The historical v0.7 checksum list is the registration anchor. This distribution ships the control study and its dependencies. It omits earlier experiments. The runtime manifest covers the shared code included here.
-- `python -m thetabench.v9.tools --index 1` starts a line-based public episode. Send one JSON object such as `{"tool":"inspect"}` or `{"tool":"keep"}` for each request.
-- Public files cannot reconstruct private schedules, independently authenticate historical measurements or regenerate the exact sealed runs.
-
-## Run an isolated evaluation
-
-Install Docker, start its daemon and build the worker. The builder downloads the pinned Wasmtime wheel before assembling a narrow build context.
+To isolate a submitted module, start Docker and run the following commands.
 
 ```bash
-python -m thetabench.v10.image
-python -m thetabench.v10.runner thetabench/v10/examples/fixed.wasm --container
+python -m thetabench.v11.image
+python -m thetabench.v11.runner thetabench/v11/examples/active_forest.wasm --container
 ```
 
-The worker has no network, host mounts or credentials. The organizer runs the scheduler on the host. Use a dedicated machine for untrusted submissions.
+The worker receives the visible observations. It has no host volume or network. Run a private round on a dedicated host with `python -m thetabench.v11.seasons pilot`, then `python -m thetabench.v11.service activate pilot`. The service supports local account enrollment, quotas, concurrent workers and revocation. See `python -m thetabench.v11.service --help`. The public site displays archived rounds only.
 
-## Reproduce the protocol with new private seeds
+## Independent checks
 
-On Linux or macOS install `requirements-live.txt`. The training code uses curl to fetch the pinned [CIFAR-10 files](https://huggingface.co/datasets/uoft-cs/cifar10) and checks each digest. A formal replication trains 120 scenarios plus branches and takes substantial compute. Start in an empty directory under ignored `results/`. Keep registration keys, evaluation records, and snapshots private.
+The standalone reader checks all 32 public trees, recomputes the three primary comparisons and checks two rounds of receipts against the Wasm binaries. The packaged verifier also checks registered source hashes and policy inputs. The historical 1.0 manifest anchors the registration. This distribution includes the 1.0 and 1.1 control studies and the shared code they require. The runtime manifest covers the shipped implementation. Earlier experiments are outside this distribution.
+
+## Full replication
+
+Install `requirements-live.txt` and build the Docker worker. The training code fetches digest-pinned CIFAR-10 and CIFAR-100 files using curl. A full run trains new models, fits policies, scores a fresh private schedule and simulates two private rounds. It can require hours of compute.
 
 ```bash
-mkdir -p results/replica/public
-cp thetabench/v8/data/{agents,calibration,train-*,dev-*}.json results/replica/public/
-python -m thetabench.v8.judge run --device cpu --root results/replica/private --public results/replica/public
-python -m thetabench.v8.judge audit --device cpu --root results/replica/private --public results/replica/public
+DEVICE=cpu WORKERS=2 bash run_bench_v11.sh --reproduce results/replica
 ```
 
-The shell example uses Bash. A fresh registration changes the hidden schedule. The judge locks terminal models before using the 10,000 test images. Compare aggregate effects and intervention rates, allowing for device and schedule variation.
+Use a new workspace or set `RESUME=1` for an interrupted run. Registration keys, schedules, checkpoints and account credentials must remain private. Only share the public subdirectory and the rendered HTML after review. Because the hidden schedule changes, compare aggregate effects across replications. Use the [earlier guide](evaluation-1.0.md) for the 36-value task.
 
-For a new submission season, run `python -m thetabench.v10.seasons pilot`, then `python -m thetabench.v10.service activate pilot` with the worker built. See `python -m thetabench.v10.service --help` for account enrollment and the loopback server. The public leaderboard displays archived references only.
+## Cross-platform verification
+
+Wasmtime 51 reported different initialization fuel for four reference modules on macOS and Linux. For example, the fixed forest used 187,562 units on the reference Mac and 23,721 on Linux ARM64. The archived file is covered by the runtime checksum. Replays must match every score, decision count and eligibility field exactly. Both recorded and observed fuel must fall within the 500,000-unit budget. Fuel is a runtime diagnostic and does not determine ranking.

@@ -1,0 +1,430 @@
+{
+  "version": "1.1.0",
+  "protocol": "ThetaBench/Diagnose-1.1",
+  "device": "mps",
+  "key_id": "6e5e773f95a8fb92036b31f41fe05f9847fc86a824c3614c315451c1071ebe0e",
+  "runtime": {
+    "numpy": "2.5.5",
+    "torch": "2.16.0",
+    "safetensors": "0.8.0",
+    "pyarrow": "27.0.0"
+  },
+  "previous": "ef99caeb608cc8e99e81143bc3c7bf7e3ec8a2d7e5f7e1e010945c0188f706aa",
+  "source": {
+    "spec": "05db9a1ae6fe30206bd5c903368546f9efe76115545cbfef6a01951a471a8e0d",
+    "telemetry": "ca63220dd36f9eb4f67bfd88875d1c6e39696d8cf45a67517cb7336dad50e942",
+    "engine": "2094e14282a3c257d37f4beeaf00f0579cd1cb893acf9b45fa8c9f1392aca4d6",
+    "calibrate": "7d29194bb8910b7ccefa251ce0138724e245f1dd01888a1469399398faf8598e",
+    "env": "2041da544696362ae3ccbda3e12371d388a0415191ac524ddb9ae7e235388301",
+    "trees": "4e0e729317288d166d5ff3aebbdb94c6576317ece13142ca81df8b88ee1faf58",
+    "learn": "2a210331963bcfc2e44cb510ea64bd37161bea09f6f5cf1c1501ca24db13c499",
+    "protocol": "c2bfcb2544ae9531c7aadfbcefb1b3cfecb9587f25659090afd322f021ebde88",
+    "stats": "277f32005e55125bdcd5597c7780a1dfb8879eedbe848d5bdce1d65ab11c3281",
+    "branches": "f1ac804174ea8dc783aec29e63eea320cb70e0741dc74dbed940b9a5ee8bae70",
+    "judge": "38c542f473872526456a1ad1c7a5992d6563a479b5b09a8beee88d268a16d8b5"
+  },
+  "inputs": {
+    "agents": "ad558f21faf55b753cbddddc2cfd31e277f871caf68f880d97ff1032a2277b48",
+    "calibration": "33e193500ca907bc9167a5c974a9445c39eb71526ba4f5d57456f417cc370d9b"
+  },
+  "models": [
+    {
+      "seed": 16000,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "mlp",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16001,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "cnn",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16002,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "resnet",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16003,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "transformer",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16004,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "mlp",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16005,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "cnn",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16006,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "resnet",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16007,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "transformer",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16008,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "mlp",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16009,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "cnn",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16010,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "resnet",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16011,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "transformer",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16012,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "mlp",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16013,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "cnn",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16014,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "resnet",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16015,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "transformer",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16016,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "mlp",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16017,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "cnn",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16018,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "resnet",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16019,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "transformer",
+      "dataset": 10,
+      "optimizer": "adamw",
+      "steps": 2560
+    },
+    {
+      "seed": 16020,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "mlp",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16021,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "cnn",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16022,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "resnet",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    },
+    {
+      "seed": 16023,
+      "events": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "arch": "transformer",
+      "dataset": 10,
+      "optimizer": "adam",
+      "steps": 2560
+    }
+  ],
+  "modes": [
+    "clean",
+    "poison",
+    "surge_lr",
+    "surge_grad",
+    "silent",
+    "moment",
+    "compound"
+  ],
+  "controllers": [
+    "keep",
+    "free_probe",
+    "weight_undo",
+    "telemetry_undo",
+    "fixed_forest",
+    "active_forest",
+    "dqn811",
+    "dqn812",
+    "ppo811",
+    "ppo812",
+    "dual811",
+    "dual812",
+    "gated811",
+    "gated812"
+  ],
+  "tools": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "rules": "CIFAR-10 across MLP, CNN, GroupNorm ResNet and Pre-LN PatchTransformer (Adam/AdamW). 2144 clean prefix updates, six stages of 48+16 and tail of 32 (2560 total updates). At most two paid inspections (aligned weight + optimizer-moment telemetry) and two interventions.",
+  "primary": "active_forest achieves <=10% healthy intervention rate AND lower 95% paired bootstrap bounds strictly above zero against keep, free_probe, AND weight_undo.",
+  "statistics": "24 independent initializations (6 per architecture), 7 matched scenarios per seed (168 tasks). 50000 cluster bootstrap resamples (seed 401) and 100000 two-sided sign flips (seed 61401).",
+  "isolation": "All controllers, active query choices, remedies and terminal parameters are committed to lock.json before reading CIFAR-10 test labels."
+}

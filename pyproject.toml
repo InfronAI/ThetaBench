@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thetabench"
+version = "1.1.0"
+description = "A weight-space-aware benchmark for autonomous neural network training"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["gymnasium>=1,<2", "numpy>=2.0,<3", "scikit-learn>=1.5", "wasmtime==51.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/InfronAI/ThetaBench"
+Results = "https://infronai.github.io/ThetaBench/"
+
+[project.optional-dependencies]
+bench = ["Pillow>=10", "pyarrow>=18", "scipy>=1.14", "stable-baselines3>=2.7", "torch>=2.9.1", "safetensors>=0.6"]
+
+[project.scripts]
+thetabench = "thetabench.v11.__main__:main"
+thetabench-v1 = "thetabench.v10.__main__:main"
+thetabench-service = "thetabench.v11.service:main"
+
+[tool.setuptools]
+py-modules = ["assets", "lab", "records", "train", "review_theta", "review_theta_v11"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["thetabench*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+thetabench = ["*.json", "*.sha256", "v*/manifest.sha256", "v*/models.json", "v*/data/*.json", "v*/examples/*.wasm", "v*/examples/*.wat", "v*/Dockerfile", "v11/web/*.html", "v11/web/*.css", "v11/web/*.js", "v*/tests/*.py"]

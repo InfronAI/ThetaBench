@@ -1,0 +1,496 @@
+{
+  "image": "sha256:9ed36f17e3a202f13f86f97edbd8b67abd3b2fdba9123f5b1d730aebf493e2ab",
+  "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+  "rounds": [
+    {
+      "rules": {
+        "protocol": "ThetaBench/Diagnose-1.1",
+        "season": "autumn",
+        "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+        "expires_utc": 1799222429,
+        "quota": 3,
+        "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+        "max_bytes": 196608,
+        "fuel_per_episode": 500000,
+        "timeout_seconds": 45,
+        "healthy_limit_pct": 10,
+        "ranking": "eligible best accuracy per account",
+        "max_workers": 2
+      },
+      "entries": {
+        "active_forest": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "alpha",
+            "season": "autumn",
+            "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+            "policy": "80cca06184e080add2960a72ed159936bf6327a74c97444286e82e2c97196db3",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 31.033117350611953,
+              "dataset_accuracy": {
+                "cifar10": 42.662586993040556,
+                "cifar100": 13.588912886969043
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 1.95,
+              "interventions": 0.85,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2555.2,
+              "peak_fuel": 87997
+            }
+          },
+          "id": "4d3728a706935397928594b06df416d5ed24ff989f8e50a251df787cb4fe1344"
+        },
+        "fixed_forest": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "beta",
+            "season": "autumn",
+            "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+            "policy": "f63b6faf285a4a6bf4e746462dc1123c17241a156e6be62281baceee2cc79049",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 27.603791696664267,
+              "dataset_accuracy": {
+                "cifar10": 38.36493080553556,
+                "cifar100": 11.462083033357331
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 1.85,
+              "interventions": 0.65,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2556.8,
+              "peak_fuel": 22998
+            }
+          },
+          "id": "59cfbd374e0d748e74ad50d869533c2fe841f68e4d2721e2960c5df9d386da05"
+        },
+        "weight_undo": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "gamma",
+            "season": "autumn",
+            "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+            "policy": "6521a43c2f3f71765dad9c8ffdbd0f17d182c930147f2e209350ee1545412948",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 25.07319414446844,
+              "dataset_accuracy": {
+                "cifar10": 33.595312375009996,
+                "cifar100": 12.290016798656108
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 1.85,
+              "interventions": 0.65,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2549.6,
+              "peak_fuel": 928
+            }
+          },
+          "id": "fba0eae5f2ead565c62e2f077de286da597408b614c3fb7302dfcea0fb10c531"
+        },
+        "free_probe": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "alpha",
+            "season": "autumn",
+            "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+            "policy": "6fe5aae95ceb9de962894fceb468f224378913bdf93544a51f7aebc9820331b7",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 25.07319414446844,
+              "dataset_accuracy": {
+                "cifar10": 33.595312375009996,
+                "cifar100": 12.290016798656108
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 0.0,
+              "interventions": 0.65,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2549.6,
+              "peak_fuel": 570
+            }
+          },
+          "id": "1cfdb98cebbcf6199b3534a35ed8032d0c910b12df431e039f88cdad8e27d9c0"
+        },
+        "keep": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "alpha",
+            "season": "autumn",
+            "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+            "policy": "ed32ccb0542506c7d66fd0191183c0750c54d8b0863fa4cd48c56c3ddc92a545",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 24.468442524598032,
+              "dataset_accuracy": {
+                "cifar10": 33.08935285177186,
+                "cifar100": 11.537077033837294
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2560.0,
+              "peak_fuel": 36
+            }
+          },
+          "id": "d5eba16dae4ccf472a318ba47b905f6734789ae61bfc35850df529fd24d14863"
+        },
+        "dqn": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "beta",
+            "season": "autumn",
+            "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+            "policy": "d0746a375b1e731a15ca35a7953304ed53edb467a845df2179e4de00348b20d0",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 30.847132229421646,
+              "dataset_accuracy": {
+                "cifar10": 43.28053755699544,
+                "cifar100": 12.197024238060955
+              },
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 0.85,
+              "interventions": 1.7,
+              "stops": 0,
+              "refused": 10,
+              "updates": 2560.0,
+              "retained": 2549.6,
+              "peak_fuel": 111144
+            }
+          },
+          "id": "9bbc76ecbe1df2795eb338ea296b427a366fd77eac7045de74569ae6092e450f"
+        },
+        "stop": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "gamma",
+            "season": "autumn",
+            "commitment": "6c5368ca2295466cbf70c5288a28f3df9bfbe98d324fda0584822566574377e5",
+            "policy": "91d3565ab9dc763cb1da8e2489e3fddadde0d0d479013dac3a227564dfc870e3",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 35.179985601151905,
+              "dataset_accuracy": {
+                "cifar10": 46.69026477881769,
+                "cifar100": 17.91456683465323
+              },
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 20,
+              "refused": 0,
+              "updates": 2208.0,
+              "retained": 2208.0,
+              "peak_fuel": 6
+            }
+          },
+          "id": "e9f494b614fa11f7ed5fb95c5b359612dffad430e451c0f13276de2792704a00"
+        }
+      },
+      "leaderboard": {
+        "protocol": "ThetaBench/Diagnose-1.1",
+        "season": "autumn",
+        "entries": [
+          {
+            "account": "alpha",
+            "accuracy": 31.033117350611953,
+            "healthy_pct": 0.0,
+            "receipt": "4d3728a706935397928594b06df416d5ed24ff989f8e50a251df787cb4fe1344"
+          },
+          {
+            "account": "beta",
+            "accuracy": 27.603791696664267,
+            "healthy_pct": 0.0,
+            "receipt": "59cfbd374e0d748e74ad50d869533c2fe841f68e4d2721e2960c5df9d386da05"
+          },
+          {
+            "account": "gamma",
+            "accuracy": 25.07319414446844,
+            "healthy_pct": 0.0,
+            "receipt": "fba0eae5f2ead565c62e2f077de286da597408b614c3fb7302dfcea0fb10c531"
+          }
+        ]
+      }
+    },
+    {
+      "rules": {
+        "protocol": "ThetaBench/Diagnose-1.1",
+        "season": "winter",
+        "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+        "expires_utc": 1799222443,
+        "quota": 3,
+        "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+        "max_bytes": 196608,
+        "fuel_per_episode": 500000,
+        "timeout_seconds": 45,
+        "healthy_limit_pct": 10,
+        "ranking": "eligible best accuracy per account",
+        "max_workers": 2
+      },
+      "entries": {
+        "active_forest": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "alpha",
+            "season": "winter",
+            "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+            "policy": "80cca06184e080add2960a72ed159936bf6327a74c97444286e82e2c97196db3",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 31.22990160787137,
+              "dataset_accuracy": {
+                "cifar10": 43.7564994800416,
+                "cifar100": 12.44000479961603
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 1.95,
+              "interventions": 0.65,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2556.8,
+              "peak_fuel": 110255
+            }
+          },
+          "id": "87c16e604b8726c670921b86f5c813a596e4ab3441187ec447cc391d5a85cc22"
+        },
+        "fixed_forest": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "beta",
+            "season": "winter",
+            "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+            "policy": "f63b6faf285a4a6bf4e746462dc1123c17241a156e6be62281baceee2cc79049",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 32.87257019438445,
+              "dataset_accuracy": {
+                "cifar10": 45.924326053915685,
+                "cifar100": 13.294936405087594
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 1.9,
+              "interventions": 0.65,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2555.2,
+              "peak_fuel": 23427
+            }
+          },
+          "id": "82efae6bf5f038f597c60830b3ae9f3c7379bb14c25baaaf54f897e8b90c3813"
+        },
+        "weight_undo": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "gamma",
+            "season": "winter",
+            "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+            "policy": "6521a43c2f3f71765dad9c8ffdbd0f17d182c930147f2e209350ee1545412948",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 26.831053515718743,
+              "dataset_accuracy": {
+                "cifar10": 36.11711063114951,
+                "cifar100": 12.901967842572594
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 1.85,
+              "interventions": 0.75,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2548.0,
+              "peak_fuel": 928
+            }
+          },
+          "id": "8d652473658fdccf5ef0619d838ade38e7dd2e932df37ffb8b82f2d43add4bed"
+        },
+        "free_probe": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "alpha",
+            "season": "winter",
+            "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+            "policy": "6fe5aae95ceb9de962894fceb468f224378913bdf93544a51f7aebc9820331b7",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 25.033597312215022,
+              "dataset_accuracy": {
+                "cifar10": 34.077273818094554,
+                "cifar100": 11.468082553395728
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 0.0,
+              "interventions": 0.7,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2548.8,
+              "peak_fuel": 570
+            }
+          },
+          "id": "5944b7e123e8d6e04f8ce966cb85acd6b56bfb6faec91aafd05caadf3af6a522"
+        },
+        "keep": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "alpha",
+            "season": "winter",
+            "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+            "policy": "ed32ccb0542506c7d66fd0191183c0750c54d8b0863fa4cd48c56c3ddc92a545",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 24.916006719462445,
+              "dataset_accuracy": {
+                "cifar10": 34.07527397808175,
+                "cifar100": 11.177105831533478
+              },
+              "healthy_pct": 0.0,
+              "eligible": true,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 0,
+              "refused": 0,
+              "updates": 2560.0,
+              "retained": 2560.0,
+              "peak_fuel": 36
+            }
+          },
+          "id": "31d8aa561f5a8db899779f1fbf11adeeca53157d023f63ef9d7cd1237b55241c"
+        },
+        "dqn": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "beta",
+            "season": "winter",
+            "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+            "policy": "d0746a375b1e731a15ca35a7953304ed53edb467a845df2179e4de00348b20d0",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 33.083753299736024,
+              "dataset_accuracy": {
+                "cifar10": 47.156227501799854,
+                "cifar100": 11.975041996640268
+              },
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 0.7,
+              "interventions": 1.9,
+              "stops": 0,
+              "refused": 9,
+              "updates": 2560.0,
+              "retained": 2550.4,
+              "peak_fuel": 111169
+            }
+          },
+          "id": "fb7c59ead476dcafae0e4b134652f13a7904c261cf4ee1cec8029c2c32d8a302"
+        },
+        "stop": {
+          "result": {
+            "protocol": "ThetaBench/Diagnose-1.1",
+            "account": "gamma",
+            "season": "winter",
+            "commitment": "42e320a5b7f1fe3682a52e214302d5f89f13704c6a205cb67ec973a18127ca39",
+            "policy": "91d3565ab9dc763cb1da8e2489e3fddadde0d0d479013dac3a227564dfc870e3",
+            "worker": "02d61b60ebdc92074a2e1cf7a0333e66916365390740ceafc9874aa3858ce328",
+            "metrics": {
+              "episodes": 20,
+              "accuracy": 34.91480681545476,
+              "dataset_accuracy": {
+                "cifar10": 48.8200943924486,
+                "cifar100": 14.056875449964004
+              },
+              "healthy_pct": 100.0,
+              "eligible": false,
+              "queries": 0.0,
+              "interventions": 0.0,
+              "stops": 20,
+              "refused": 0,
+              "updates": 2208.0,
+              "retained": 2208.0,
+              "peak_fuel": 6
+            }
+          },
+          "id": "377e83172bac6e9a5b290e0522d19e62d7cbc3c228e379312f441d380f76aa60"
+        }
+      },
+      "leaderboard": {
+        "protocol": "ThetaBench/Diagnose-1.1",
+        "season": "winter",
+        "entries": [
+          {
+            "account": "beta",
+            "accuracy": 32.87257019438445,
+            "healthy_pct": 0.0,
+            "receipt": "82efae6bf5f038f597c60830b3ae9f3c7379bb14c25baaaf54f897e8b90c3813"
+          },
+          {
+            "account": "alpha",
+            "accuracy": 31.22990160787137,
+            "healthy_pct": 0.0,
+            "receipt": "87c16e604b8726c670921b86f5c813a596e4ab3441187ec447cc391d5a85cc22"
+          },
+          {
+            "account": "gamma",
+            "accuracy": 26.831053515718743,
+            "healthy_pct": 0.0,
+            "receipt": "8d652473658fdccf5ef0619d838ade38e7dd2e932df37ffb8b82f2d43add4bed"
+          }
+        ]
+      }
+    }
+  ],
+  "checks": {
+    "anonymous": true,
+    "bad_version": true,
+    "duplicate": true,
+    "invalid_module": true,
+    "quota": true,
+    "revoked": true,
+    "expired": true,
+    "old_round": true,
+    "new_quota": true,
+    "healthy_filter": true,
+    "independent_accounts": true,
+    "concurrent_parallel": true
+  }
+}

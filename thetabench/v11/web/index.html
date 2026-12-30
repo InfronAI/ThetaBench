@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ThetaBench 1.1 · Diagnose training failures</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header><div class="wrap line">
+<div class="brand"><span>θ</span> ThetaBench <i>1.1</i></div>
+<span class="local">Verified reference runs · Offline explorer</span>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">Autonomous training benchmark · Diagnose 1.1</div>
+<h1>Can you spot a failure before loss changes?</h1>
+<p>Use two inspections to see how weights and optimizer state change. Decide when to intervene while leaving at least 90% of healthy runs alone.</p></div>
+<div class="sketch" aria-hidden="true">
+<svg viewBox="0 0 330 142" fill="none" stroke-width="2">
+<g stroke="#395455" stroke-dasharray="3 6"><path d="M24 10V125M78 10V125M132 10V125M186 10V125M240 10V125M294 10V125"/></g>
+<path d="M8 123Q52 115 78 89T132 71L186 118L240 112L294 108L324 110" stroke="#fa9f7c"/>
+<path d="M8 123Q52 115 78 89T132 71L186 92L240 76L294 70L324 68" stroke="#e2c97e"/>
+<path d="M8 123Q52 115 78 89T132 71Q167 66 186 52T240 36T294 19L324 16" stroke="#8ee9b9" stroke-width="3"/>
+<g fill="#8ee9b9"><circle cx="132" cy="71" r="5"/><circle cx="186" cy="52" r="5"/><circle cx="294" cy="19" r="4"/></g></svg>
+<span>Illustration of three possible training paths</span></div>
+</section>
+<nav id="nav" aria-label="Study sections">
+<button data-page="results" class="on">Formal results</button>
+<button data-page="ablations">Policy comparisons</button>
+<button data-page="tools">Interventions</button>
+<button data-page="play">Try a run</button>
+<button data-page="rounds">Private rounds</button>
+</nav>
+<section class="screen" id="results">
+<div class="title"><div><div class="eyebrow">Four architectures · 168 held-out runs</div><h2>Active inspection beats the three registered baselines</h2></div><span class="tag">24 initializations × 7 scenarios</span></div>
+<div id="highlights" class="metrics"></div>
+<div class="panel">
+<div class="line"><h3>Accuracy difference by model</h3><label>Active forest minus <select id="reference"></select></label></div>
+<div class="note" id="contrast"></div>
+<div id="plot"></div><p class="note" id="seedinfo" aria-live="polite"></p>
+</div>
+<div class="panel">
+<div class="line"><h3>Policy scores by architecture</h3><select id="arch" aria-label="Select architecture"></select></div>
+<div id="toplist"></div>
+<p class="note">The registered policy must change at most 10% of clean runs. The lower bounds of its paired 95% intervals must exceed zero against always continuing, probe-only undo and weight-based undo. The health constraint applies across all architectures.</p>
+</div>
+<details><summary>Study design and uncertainty</summary><p>Each seed defines seven matched runs of an MLP, CNN, residual network or patch transformer. Each run has 2,144 initial updates, six 64-update stages and a 32-update tail. Compare clean runs with corrupted batches, learning rate spikes, gradient spikes, silent rescaling, corrupted optimizer moments and compound faults. Intervals use 50,000 paired bootstrap replicates over seeds. Tests use 100,000 two-sided sign flips.</p><p id="commit"></p></details>
+</section>
+<section class="screen" id="ablations" hidden>
+<div class="title"><div><div class="eyebrow">Three paired comparisons</div><h2>Which changes helped?</h2></div></div>
+<div id="ablationCards" class="metrics"></div>
+<div id="modeBreakdown" class="panel"></div>
+</section>
+<section class="screen" id="tools" hidden>
+<div class="title"><div><div class="eyebrow">Known incident time · One intervention</div><h2>The best response depends on the fault</h2></div><select aria-label="Training scenario" id="mode"></select></div>
+<p>Apply one action at the end of the affected stage and keep training. A rollback can undo local damage while a persistent fault may return. Resetting the optimizer preserves the current weights. These comparisons assume knowledge of incident timing.</p>
+<div id="effects" class="panel"></div>
+</section>
+<section class="screen" id="play" hidden>
+<div class="title"><div><div class="eyebrow">Public development · 487 paths per run</div><h2>Inspect weights and optimizer state</h2></div>
+<div class="line"><select aria-label="Run" id="episode"></select><button id="reset" class="outline">Restart</button></div></div>
+<div class="panel"><div class="line"><h3 id="stage"></h3><span id="credits" class="tag"></span></div>
+<div id="track" class="track"></div><div id="readings"></div>
+<div id="moves"></div><div id="ending" aria-live="polite"></div>
+<div class="line"><span class="note" id="history"></span><button id="back" class="outline">Undo last choice</button></div>
+</div>
+<div class="panel"><div class="line"><h3>Compare with a reference policy</h3><select aria-label="Replay policy" id="agent"></select></div><div id="demonstration"></div></div>
+</section>
+<section class="screen" id="rounds" hidden>
+<div class="title"><div><div class="eyebrow">Archived trials · WebAssembly policies in isolated containers</div><h2>Two rounds of 20 runs each</h2></div><select id="round" aria-label="Select round"></select></div>
+<div class="panel" id="board"></div>
+<div class="panel"><h3>12 submission and concurrency checks</h3><div id="checks" class="checks"></div></div>
+</section>
+<footer>ThetaBench 1.1 · Training diagnosis and optimizer state</footer>
+</main>
+<script id="payload" type="application/json">{{DATA}}</script>
+<script>{{JS}}</script>
+</body></html>

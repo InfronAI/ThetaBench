@@ -3,7 +3,7 @@ artifacts = [{source = "/app/answer.json", destination = "answer.json"}]
 
 [task]
 name = "InfronAI/thetabench-paired"
-version = "1.0.0"
+version = "1.1.0"
 description = "Estimate the effect of a training policy across matched models"
 keywords = ["machine-learning", "evaluation"]
 
