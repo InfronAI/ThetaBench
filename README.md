@@ -27,4 +27,4 @@ python review_theta_v11.py
 
 The independent reader checks the public trees, recomputes paired comparisons and verifies two round summaries. The private schedules stay with the evaluator.
 
-[Try a training run](https://infronai.github.io/ThetaBench/explore.html) · [Leaderboard](https://infronai.github.io/ThetaBench/) · [Run a policy](docs/evaluation.md) · [Harbor tasks](harbor/) · [Study](docs/study.md) · [ThetaGym](https://github.com/InfronAI/ThetaGym)
+[Try a training run](https://infronai.github.io/ThetaBench/explore.html) · [Leaderboard](https://infronai.github.io/ThetaBench/) · [Run a policy](docs/evaluation.md) · [Harbor Hub](https://hub.harborframework.com/orgs/infronai/datasets/thetabench) · [Run the tasks](harbor/) · [Study](docs/study.md) · [ThetaGym](https://github.com/InfronAI/ThetaGym)

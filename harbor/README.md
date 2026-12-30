@@ -2,7 +2,11 @@
 
 Three offline terminal tasks ask an agent to design a decision rule, reconstruct a controller's history and analyze an experiment. Each task accepts a small JSON file. A separate verifier scores it without running submitted code.
 
-Use Harbor with Docker and the GitHub registry. The registry pins the task files to a specific commit.
+Run the three tasks from [Harbor Hub](https://hub.harborframework.com/orgs/infronai/datasets/thetabench) with Harbor and Docker.
+
+    harbor run -d infronai/thetabench@1.1.0 -a oracle
+
+You can also use the GitHub registry. The registry pins the task files to a specific commit.
 
     harbor run --repo InfronAI/ThetaBench -d thetabench@1.1.0 -a oracle
 
